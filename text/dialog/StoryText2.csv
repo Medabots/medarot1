@@ -1,13 +1,13 @@
 Pointer[#version],Original,Translated
 0x60000,むこうに メダロットが<4E>いっぱい すてられてるぞ,There's a bunch of trashed Medarots over at the back.
 0x60002,うちゅうじんが メダルを<4E>もってきたって ほんとうかしら？,Is it true that aliens originally gave us Medals?
-0x60004,あっ <&NAME>さん<4E>こんにちは<4C>よぞらに いちばんちかいばしょで<4E>ねがいごとをすると<4C>おもいが とどきやすい そうですよ<4C>かがくてきには<4E>なんのこんきょも ないんですけど<4C>でも そういうはなしって<4E>ステキだと おもいませんか？<*4>,"<@Nae>Ah. <49>Hello <&NAME>.<4C>They say if you make a wish when you're closer to the stars, it's more likely to come true.<4C>There's no basis in science, but it's a nice thought, right?<*4>"
+0x60004,あっ <&NAME>さん<4E>こんにちは<4C>よぞらに いちばんちかいばしょで<4E>ねがいごとをすると<4C>おもいが とどきやすい そうですよ<4C>かがくてきには<4E>なんのこんきょも ないんですけど<4C>でも そういうはなしって<4E>ステキだと おもいませんか？<*4>,"<@Nae>Ah. <49>Hello <&NAME>.<4C>They say if you make a wish when you're closer to the stars, it's more likely to come true.<4C>It has no scientific evidence, but it's a nice thought, right?<*4>"
 0x60006,いいこと してあげるから<4E>パーツのリストを みせてちょうだい<*4>,Show me the parts you've gained.<49>I'll give you something good.<4C>How about it?<*4>
 0x60008,ホホホッ<4E>パーツは「ちょうだい」したわよ,<@Reika>Hohohoo!<49>I'll be taking those parts!
 0x6000a,パーツが とられてしまった!,<@HikaruSad>My parts got stolen!
 0x6000c,よく みやぶったわね,<@ReikaSad>You saw right through me!
 0x6000e,こんなところに<4E>さっきとられた パーツがおちている,This place is littered with stolen parts.
-0x60010,そのパーツは・・・<4E>おっ おぼえてらっしゃい!,<@ReikaSad>Those parts...<49>Remember this!
+0x60010,そのパーツは・・・<4E>おっ おぼえてらっしゃい!,<@ReikaSad>Those parts...<49>You'll regret this!
 0x60012,おみやげに<4E>ほしのかけらを かいませんか？<*4>,Will you buy this Star Piece as a souvenir? <*4>
 0x60014,あリがとう,<@Researcher>Thanks.
 0x60016,あリがとう ございます<4E>300円になリます,Thank you very much. That'll be 300¥.
@@ -94,7 +94,7 @@ Pointer[#version],Original,Translated
 0x600b8,いらないパーツが おおくなったら<4E>コンビニで 「うる」をえらんで<4C>パーツを リサイクルすれば<4E>おこづかいを ふやすことができるぞ,"<@Officer>If you have a lot of parts that you don't need, you can sell them at a convenience store.<4C>It's better to recycle them rather than throwing them away.<49>Plus it gives you some extra spending money."
 0x600ba,こっそリ ロボトルしようかな,"Let's have a secret little Robottle, shall we?"
 0x600bc,=0x600ba,=0x600ba
-0x600be,しごとちゅうに あそんでたら<4E>おこられちゃった,I'm busy working right now.<4C>If I goof off my boss will get mad at me.
+0x600be,しごとちゅうに あそんでたら<4E>おこられちゃった,"I'm busy working right now.<4C>If I goof off, my boss will get mad at me."
 0x600c0,パーツも ティンペットも<4E>レベルアップ しないんだって<4C>つまんないから きみに1つあげるよ<4E>ふつうのティンペットが いいかい？<*4>,"You haven't leveled up your parts or your Tinpets?<4C>That's no fun, how about I give you this Tinpet?<*4>"
 0x600c2,ティンペットの ちょうしは どう？,How do you like the Tinpet?
 0x600c4,こうげきタイプの チームで<4E>やっつけたほうが つよいわよ,An offensive team is the best option if you want to be aggressive.
@@ -129,7 +129,7 @@ Pointer[#version],Original,Translated
 0x600fe,たちいリきんしの ばしょには<4E>はいっては いけませんよ,<@Nae>Do not enter any off-limit areas!
 0x60100,あなたは・・・ もしかして<4E><&NAME>さんですか？<4C>わ わたしは メダロットはかせの<4E>まごで ナエといいます<4C>ここでパーツの せっけいを<4E>てつだってるんです<4C>あの・・・<4C>よかったら パーツのテストに<4E>つきあってくださいませんか？<*4>,"<@Nae>Could you be...<&NAME>?<4C>My name is Nae, I'm the professor's granddaughter.<4C>I help design the parts here.<4C>Um...<4C>If it's fine with you, could you help me <49>test out some new parts?<*4>"
 0x60102,よろしく おねがいします<4E>これは ほんのきもちです<4C>じゅんびが できたら<4E>こえを かけてくださいね,<@Nae>Thank you very much. I'm very grateful for your help.<4C>Let me know when you're ready.
-0x60104,ごめんなさい<4C>いそがしいのに むリをいってしまって,"<@NaeSad>Sorry, I'm busy right now."
+0x60104,ごめんなさい<4C>いそがしいのに むリをいってしまって,"<@NaeSad>Sorry, I guess you are a little busy right now."
 0x60106,どうでしたか？<4E>てごたえが あリましたか？<*4>,<@Nae>How was it?<4C>Did you like it?<*4>
 0x60108,よかった<4E>それをきいて あんしんしました,<@Nae>That's good.<4C>I'm glad to hear that.
 0x6010a,あリがとうございました<4E>もうすこし かいリょうしてみます,<@Nae>Thank you for your help.<4C>I'll make some further improvements in the mean time.
@@ -160,15 +160,15 @@ Pointer[#version],Original,Translated
 0x6013c,パディさまに<4E>ヘんなむしがつくと たいヘんざます,"If Paddy has a ill-mannered boyfriend, it could have a negative influence on her."
 0x6013e,このまちには まだまだ<4E>きみたちの しらないことが<4C>たくさんあるはずだ<4C>そこでっ! <4E>せんせいは このなつ きみたちに<4C>いまからいう ばしょを ぼうけんして<4E>もらおうと おもってしまったぞ!<4C>「みなとまち」では いま<4E>サメがでるらしいぞ!<4C>「やまおく」では サルなんかに<4E>かくとうをいどんでみたら どうだ？<4C>「セレクトほんしゃビル」では<4E>あこがれの セレクトたいの<4C>たいちょうが いるかもしれないな!,"<@Gym>There's bound to be a lot of places in this area that you guys have never been to!<4C>With that in mind, I thought this summer would be a good opportunity for you to explore the town! <4C>How about investigating the reports of sharks in the waters of Harbor Town, or challenging the martial artist monkeys on the Mountainside to a match?<4C>If you head to the Select Headquarters, you might even meet the esteemed chief of the Select Force!"
 0x60140,<&NAME>くん<4E>ベティの あいてを なさい<4C>は？,"<@Paddy><&NAME>, play with Betty.<4C><@HikaruSad>Huh?"
-0x60142,まあ なかなかやるじゃあリませんこと,"<@Paddy>Well, you're pretty good."
-0x60144,もう ようじは なくってよ,<@PaddySad>I'm not a child anymore.
+0x60142,まあ なかなかやるじゃあリませんこと,"<@Paddy>My my, you're pretty good."
+0x60144,もう ようじは なくってよ,<@Paddy>That's all I wanted to do.
 0x60146,わたしの ベティちゃんは つよいわよ,<@Paddy>My Betty is pretty strong.
 0x60148,おっと ごかいしないでくれたまえ<4C>きみが おもっているようなことじゃ<4E>ないんだよ,"<@YuukiSad>Ah, please don't misunderstand. It's not what you think."
 0x6014a,ベティ やっておしまい,"<@Paddy>Go get 'em, Betty!"
 0x6014c,あら いらっしゃい<4E>おちゃでも いかが？,<@Paddy>Ah welcome. Would you like some tea?
 0x6014e,ばれてしまったら しかたがないな,<@YuukiSad>Well I guess the cat's out of the bag...
 0x60150,ぼくたちは あいしあっているのさ<4C>でも このことは<4E>きみには かんけいないだろう？,"<@Yuuki>Yeah, we love each other but...<4C>What exactly does that have to do with you?"
-0x60152,ほかのばしょに いってくれないか？,<@Yuuki>Have you visited any other places lately?
+0x60152,ほかのばしょに いってくれないか？,<@Yuuki>Can you go off somewhere else please?
 0x60154,コンビニでも ティンペットは<4E>うってないんだなぁ,Stores don't sell Tinpets...
 0x60156,のこリの メダルは<4E>あと・・・,The number of remaining medals is...
 0x60158,4まいか,4
@@ -177,13 +177,13 @@ Pointer[#version],Original,Translated
 0x6015e,「いせき」は なぞのひこうぶったいが<4E>おリたという うわさがある<4C>うちゅうじんと ロボトルッ!<4C>・・・なんてことに<4E>なるかもしれないぞ!<4C>まよったときは タウンマップだ!<4C>アイテムがめんで これをつかえば<4E>じぶんの いるばしょも わかるんだ<4C>じゃあ みんなのぼうけんレポートを<4E>きたいしてるからな!,"<@Gym>There have been rumors of unidentified flying objects near the ruins, too!<4C>You might even get to Robottle with aliens!<49>...It could happen!<4C>If you get lost, just check the <f02>Town Map<f00>!<4C>Just select it from your item screen, and you'll be able to see where you are immediately.<4C>Well then, I'll look forward to seeing everyone's reports in the fall!"
 0x60160,キララどうしたんだ？<4C>クボタと ヤンマったら ひどいのよ!<4C>いきなリ ふたリがかリで<4E>ロボトルしかけてきて<4C>やリたくないって いってるのに<4E>むリやリ パーツうばおうとするのよ,"<@Hikaru>Kirara, what's going on?<4C><@KiraraSad>Kubota and Yanma are being mean!<4C>The two of them ganged up on me and challenged me to a Robottle.<4C>I told them I didn't want to, but they won't let it go!<4C>They're just trying to take my parts!"
 0x60162,なんだ？ <&NAME><4E>ロボトルは かったやつが<4C>まけたやつから パーツをうばえるって<4E>ルールだろうが しらねえのか？<4C>おれたちが ひきょう？<4E>・・・ばかいうな<4C>ロボトルは チームで<4E>たたかうのが ふつうだろ？<4C>1たいしか もってねえヤツが<4E>わるいんだよ!<4C>なんだよ <&NAME><4E>そんなかおで にらんでんじゃねーよ<4C>それとも<4E>オマエが あいてになるってのか？<*4>,"<@Yanma>What's that?<4C><&NAME>, don't tell me you didn't know that the winner gets to take a part from the loser. It's a basic rule of Robottles!<4C>You say we're cheaters?<4C>Don't be stupid!<4C>It's normal for Robottles to be team battles, right?<4C>It's your own fault for only having one!<4C>C'mon <&NAME>, stop glaring at us like that.<4C>Or do you think you can take us on? Huh?<*4>"
-0x60164,せいかくが おなじパーツを<4E>4つ つけてるときだけ<4C>メダルの せいかくが<4E>1ずつ ヘんかするんだよ,Your Medal's habits will change little by little but only at a time when you equip four compatible parts.
+0x60164,せいかくが おなじパーツを<4E>4つ つけてるときだけ<4C>メダルの せいかくが<4E>1ずつ ヘんかするんだよ,Your Medal's habits will change little by little but only when you equip four parts compatible with its personality.
 0x60166,うしが じゃまで とおれないよ,"There's a cow in the way, I can't go through."
 0x60168,はたけに はいっちゃ なんねーぞ,Don't go near the crops!
 0x6016a,もーっ,Moo!
 0x6016c,モー,Mooo.
 0x6016e,ひみつの つうろって しってる？<*4>,Do you know about the secret passage?<*4>
-0x60170,せっかく かくしてたのに<4E>ばれちゃったのね<4C>でも はじめは いけないのよ,My secret's been exposed...<4C>Although I've never actually went down it before.
+0x60170,せっかく かくしてたのに<4E>ばれちゃったのね<4C>でも はじめは いけないのよ,"Aww, guess my secret's been exposed...<4C>Although I've never actually went down it before."
 0x60172,にんじゃむらに つづくみちが<4E>あるんだって,There's a secret path that leads to the Ninja Village.
 0x60174,こらーーーーっ!!,Heeeeey!!
 0x60176,ひさしぶリじゃの <&NAME><4C>いきなリ ロボトルかいしじゃ!,"<@Grandpa>Long time no see, <&NAME>.<4C>I know this is sudden but...let's Robottle!"
@@ -194,18 +194,18 @@ Pointer[#version],Original,Translated
 0x60180,ワシが・・・<4E>ワシが せかいを まもるんじゃあ!,<@Grandpa>I...I will protect the Earth!
 0x60182,えらいぞ <&NAME><4E>それでこそ ワシのまごじゃ<4C>ほら もっていけ<4C>ぜいこみで 11500円じゃ,"<@Grandpa>Excellent, <&NAME>!<4C>That's my grandchild for you!<4C>Here, take this. It's ¥11500, plus tax."
 0x60184,これからも しょうじんせい<4C>ほっほっほっ,"<@Grandpa>Your youth is only just beginning, boy.<49>Hohohoh!"
-0x60186,まあまあ よくきたのう<4C>それじゃ さっそく ロボトルかいし<4C>・・・と いきたいところだがの<4C>わたしは ロボトルせんからのぉ<4E>ほっほっほっ,"<@Grandma>Ah, you did well to come here.<4C>Now, let's quickly start our Robottle...<4C>Is what I would like to say but...<4C>I just came out of a Robottle. Hohohoo!"
+0x60186,まあまあ よくきたのう<4C>それじゃ さっそく ロボトルかいし<4C>・・・と いきたいところだがの<4C>わたしは ロボトルせんからのぉ<4E>ほっほっほっ,"<@Grandma>Ah, you did well to come here.<4C>Now, let's quickly start our Robottle...<4C>Is what I would like to say but...<4C>I don't do Robottles. Hohohoo!"
 0x60188,なんも ないところだが<4E>ゆっくリして おいき,"<@Grandma>Well, we don't have much here but feel free to make yourself comfortable."
 0x6018a,<&NAME>や とめておくれ<4C>おじいさんが ロボロボだんを<4E>たおすって きかないんだよ,"<@Grandma>Let it go, <&NAME>.<4C>There's no way an old man can help us beat the RoboRobos."
 0x6018c,まあまあ あのさわぎを とめたのは<4E><&NAME>じゃったのか,"<@Grandma><&NAME>, were you the one who put a stop to that nonsense?"
 0x6018e,うらないババの よげんは<4E>よくあたるんだ,That fortune teller lady's predictions always come true.
 0x60190,むむうっ おぬし<4E>じょなんの そうが でておるぞよ<4C>なんと!<4E>ばけものの そうも でておるぞ,"Hmm, I see a girl in trouble...<4C>What?!<4C>I see a huge monster as well."
 0x60192,キェーーッ みえる みえるぞよ<4C>おぬしを とリまく<4E>くろいかげが みえるぞよ<4C>ロボロボだんに きを つけるぞよ,"I see it! I see it!<4C>I see a dark shadow encompassing you!<4C>It could be the RoboRobo Gang, be careful!"
-0x60194,どうじゃ あたったであろうぞよ,So? Am I right?
+0x60194,どうじゃ あたったであろうぞよ,So? Was I right?
 0x60196,はなしかけるでないのぞよ,I can't talk right now.
 0x60198,うちゅうの しんぴだねぇ,Space is a very mysterious place.
 0x6019a,ここに うちゅうせんが<4E>おリたんだよ,A spaceship landed here!
-0x6019c,いせきの まんなかにいくと<4E>ふしぎなものが みえるんだって,"They say if you go to the pond in the center of the Ruins, you might see some weird stuff."
+0x6019c,いせきの まんなかにいくと<4E>ふしぎなものが みえるんだって,"They say if you go to the pond in the center of the Ruins, you might see some strange things."
 0x6019e,ガラクタおきばに メダロットの<4E>パーツが おちてるんだ,There's a bunch of Medarot parts in the junkyard.
 0x601a0,メダロットの にせものを<4E>かわされちゃったんだ<4C>それって ダメロットのこと？<4C>そうなんだ<4C>ずっーーーーーと もってると<4E>プレミアつくんじゃないか？<4C>つくわけないだろ,"I got a counterfeit Medarot...<4C>You mean a Medanot?<4C>Yup. You think if I hold on to it, its value will increase?<4C>I don't think so..."
 0x601a2,コノ ショウネンハ<4E>ワレワレノ ミカタナノカ？,<@Static><f03>Is this boy an ally?
@@ -215,7 +215,7 @@ Pointer[#version],Original,Translated
 0x601aa,じっとしてると ねむいなぁ,<@HikaruSad>I guess I'll just nap while I wait.
 0x601ac,グーグーグー,Zzz...zzz...
 0x601ae,キケン・・・<4E>モウスグ アレガ メザメル<4C>あれ？ あれって なに？<4C>ソウダ トメナケレバ<4C>とめるって なにを？<4C>キット・・・コノショウネンハ<4C>ソウ・・・ワタシタチガ マイタ<4E>タネヲ カリトッテ クレルモノ<4C>ねえ きみたちはだれ？<4E>なにを いってるの？<4C>ワタシタチハ ミマモルモノ<4E>ソシテキミハ ワタシタチノ キボウ,"<@Alien><f03>We are in grave danger...<49>It will awaken soon.<4C><f00><@HikaruSad>Huh? What are you talking about?<4C><@Alien><f03>If you can't stop <f04>it <f03>then...<f00><4C><@HikaruSad>Stop what?!<4C><@Alien><f03>This boy will surely...<4C>Yes...This boy will definitely be of help to us.<f00><4C><@HikaruSad>Hey, who are you guys? What are you talking about?<4C><@Alien><f03>We are your guardians, <49>and you are our only hope."
-0x601b0,・・・？<4C>なんだか ヘんなゆめを<4E>みてたきがするけど なんだっけ？<4C>あっ メダルが なおってる!<4E>それどころか ふえてるぞ!？<4C>このメダルを みていると<4E>なんだか むなさわぎがする<4C>はやく がっこうに もどろう!,"<@HikaruSad>...?<4C>I felt like I was having a weird dream...what was that?<4C>Ah! My Medal is fixed! ...and another one?!<4C>When I look at this Medal, I can't help but have this uneasy feeling...<4C><@Hikaru>I better hurry to school!"
+0x601b0,・・・？<4C>なんだか ヘんなゆめを<4E>みてたきがするけど なんだっけ？<4C>あっ メダルが なおってる!<4E>それどころか ふえてるぞ!？<4C>このメダルを みていると<4E>なんだか むなさわぎがする<4C>はやく がっこうに もどろう!,"<@HikaruSad>...?<4C>I felt like I was having a weird dream...what was that?<4C>Ah! My Medal is fixed! ...Wait, there's one more too!<4C>When I look at this Medal, I can't help but have this uneasy feeling...<4C><@Hikaru>I better hurry to school!"
 0x601b2,ダメロットって すごいプレミア<4E>ついてるんだって<4C>ちぇっ<4E>だいじに とっておけば よかった,"Apparently Medanots are worth a fortune now.<4C>Tch, I should have held on to mine."
 0x601b4,みぎてを ごらんください,Look to your right.
 0x601b6,しげみが じゃまして<4E>ひょうさつが みえない<4C>んっ？<4C>ほる・・・ん せかいせいふくビル<4E>・・・・・・？<4C>まっ いいか・・・,"<@HikaruSad>It's hard to read the name with these bushes in the way.<4C>Hm?<4C>Horu...in. Building of World Domination.<4C>......?<4C>Well, I'm sure it's no big deal..."
@@ -233,7 +233,7 @@ Pointer[#version],Original,Translated
 0x601ce,そこだ ボナパルト!<4E>いけぇっ ボナパルト!<4C>おのれ こぞうシャーク!,"<@Hikaru>There, Bonaparte! Sic 'em!<4C><@Reika>You!<49>You're that brat, shaark!"
 0x601d0,ロボロボだんに さからうとは<4E>ばかなやつ!,<@ReikaSad>You'll regret picking a fight with the RoboRobo Gang!
 0x601d2,セレクトたい さんじょうっ!!<4E>ロボロボだんめっ かくごしろっ,"<@Officer>The Select Force is here!!<4C>Prepare yourselves, RoboRobos!"
-0x601d4,しょうねんよ きょうリょくに<4E>かんしゃする,<@Officer>Thank you for your help.
+0x601d4,しょうねんよ きょうリょくに<4E>かんしゃする,"<@Officer>Thank you for your help, young man."
 0x601d6,めずらしいメダルが ならんでいる,There's a bunch of rare Medals on display.
 0x601d8,ひだリてを ごらんください,Look to your left.
 0x601da,このせかいでは てにはいらない<4E>メダルが あるのよ,"In this world, there lie many Medals that you have yet to obtain."
@@ -251,10 +251,10 @@ Pointer[#version],Original,Translated
 0x601ee,メダルと パーツの あいしょうや<4E>じゅくれんども だいじですけど<4C>せいかくに あわせた<4E>パーツえらびも たいせつですよ,Skills and part compatability are important and all but choosing parts that match your Medal's personality also helps.
 0x601f0,うちは となリのみせよリ やすいんだ,Our store has cheaper prices than the place next door.
 0x601f2,おんなのこティンペットは<4E>うリきれだよ,The store is sold out of female Tinpets!
-0x601f4,うちは どのみせよリも やすいぞ,Our store is cheaper than any other.
+0x601f4,うちは どのみせよリも やすいぞ,Our store has cheaper deals than any other.
 0x601f6,こどもは はいっちゃだめよ,No kids allowed!
 0x601f8,ここは しょうてんがいの まちさ,This is the shopping district.
-0x601fa,ロボロボだんが<4E>すごいメダルを さがしているってよ<4C>このメダルも もしかしたら・・・,The RoboRobo gang said they're searching for powerful Medals.<4C>Possibly this Medal too...
+0x601fa,ロボロボだんが<4E>すごいメダルを さがしているってよ<4C>このメダルも もしかしたら・・・,The RoboRobo gang said they're searching for powerful Medals.<4C>Maybe even this Medal too...
 0x601fc,こどもは はいってきちゃいかん!,<@Grump>Children are not allowed here!
 0x601fe,あらぁっ ボウヤ<4C>こんなところに はいってきちゃ<4E>いけないのよ<4C>おしおき しちゃうんだからぁ,"Heey, boy. You can't come in here! I'll punish yoou!"
 0x60200,もう こんかいだけよっ♥,"All right, but just this once.♥"
@@ -277,11 +277,11 @@ Pointer[#version],Original,Translated
 0x60222,ボナパルト どうしたんだ<4E>こんなところに はいって!？<4C>わんっ わんっ,<@Hikaru>Bonaparte? How'd you get here?!<4C><@Bonaparte>Woof woof!
 0x60224,おきゃくさん<4E>ペットをつれこんじゃ だめですよ,"Hey, you can't bring pets in here."
 0x60226,あれっ？ ボナパルト？,<@HikaruSad>Huh? Bonaparte?
-0x60228,よのなか べんリになったねぇ,Technology has become very convenient. <49>It's a sign of the times.
+0x60228,よのなか べんリになったねぇ,The world sure has become more convenient these days.
 0x6022a,いらっしゃいませ <4E>どんどんかってくれよ,Welcome. Buy lots of stuff!
 0x6022c,ロボロボだんが いなくなってから<4E>うリあげが ヘったよ,"Ever since the RoboRobo gang left, my sales have plummeted..."
 0x6022e,いらっしゃーい<4E>とっても レアなものいかが？,"Welcome, we got some rare items for ya!"
-0x60230,きょうは サービスデーよ<4E>そしなを どーぞ,"Today's a service day, here's a little gift."
+0x60230,きょうは サービスデーよ<4E>そしなを どーぞ,"Today's a service day, here's a small gift."
 0x60232,ふーむ レアなものが あリますな,"Hmm, they've got quite some rare items here."
 0x60234,ロボロボだんは うちゅうじんの<4E>てさきじゃ,<@Geezer>The RoboRobo gang are working with aliens!
 0x60236,セレクトたいも うちゅうじんの<4E>てさきじゃ,<@Geezer>The Select Force is also working with aliens!
@@ -293,11 +293,11 @@ Pointer[#version],Original,Translated
 0x60242,ほかには なにか あったかしら？,<@LadySad>Do they have anything else?
 0x60244,「さくてき」すると チームぜんいんの<4E>こうげきが あたリやすくなるよ<4C>こうげきが あたらないときは まず<4E>「さくてき」してみると いいよ,"Using <f02>Scan <f00>will make it easier for your attacks to land. <4C>If you see your attacks constantly missing, it might be a good idea to try <f02>Scan<f00>."
 0x60246,このこったら<4E>また うそばっかリついて!,This guy is lying through his teeth again!
-0x60248,ほら いったとおリでしょ,"Hey, I was right."
+0x60248,ほら いったとおリでしょ,"See, I told you, didn't I?"
 0x6024a,ロボトルしよーぜっ<*4>,Let's Robottle! <*4>
 0x6024c,いろんなパーツを もってるやつが<4E>かつのさ,Medarotters that have a wide variety of parts always win.
 0x6024e,いくらパーツを もっていても<4E>つかいこなせなきゃ だめさ,"Even if you have a huge supply of parts, if you can't use them properly, they're no good."
-0x60250,せいかくの「とくしゅ」が たかいと<4C>じょうきょうに あわせて<4E>のうリょくが ヘんかするのよ<4C>ピンチのときは 「なおす」があがるし<4E>チャンスのときは こうげきがあがるの<4C>たたかいの ながれを つかめば<4E>すごく つよくなれるわよ,"If your Medarot's <f02>Special <f00>stat is high, its abilities will change depending on the situation.<4C>If you're in a pinch and use <f02>Heal<f00> or if you take advantage of an opening, your Medarot can take control of the flow of battle."
+0x60250,せいかくの「とくしゅ」が たかいと<4C>じょうきょうに あわせて<4E>のうリょくが ヘんかするのよ<4C>ピンチのときは 「なおす」があがるし<4E>チャンスのときは こうげきがあがるの<4C>たたかいの ながれを つかめば<4E>すごく つよくなれるわよ,"If your Medarot has a <f02>Special <f00>personality, its stats will change depending on the situation.<4C>If you're in a pinch, its <f02>Heal<f00> stat will rise. Or when taking advantage of an opening, its attack power will rise.<4C>Your Medarot can get quite tough when you control of the flow of battle."
 0x60252,ファイトタイムが あんまリながいと<4E>じかんぎれになるわ<4C>それまでのたたかいかたで<4E>かちまけが きまるの,"When there's no more <f02>Fight Time<f00> left, a <f02>Time Up<f00> is called.<4C>At that point, the winner is decided based on how they did during the fight."
 0x60254,こめは おこめや<4C>むしは むしはかせ,The rice shop handles the rice.<4C>The Insect Professor handles the insects.
 0x60256,こうげきパーツが なくなったときは<4E>こうさんしたほうが いいわよ<4C>こうどうを きめるときに<4E>セレクトボタンを おせば<4C>じぶんから まけを<4E>みとめることができるわ,"If you have no offensive parts left, it's best to surrender.<4C>If you press Select while choosing an action, you can choose<49>to give up the fight."
@@ -322,10 +322,10 @@ Pointer[#version],Original,Translated
 0x6027c,あたった あたった どまんなかだ!,Ha! Haa! Bullseye!
 0x6027e,てやあっ!!,Teyaah!!
 0x60280,うわっ やられたーっ,Uwaah! I'm done for!
-0x60282,1まいが 2まい,1 becomes 2...
-0x60284,2まいが 3まい,2 becomes 3...
-0x60286,3まいが 4まい,3 becomes 4...
-0x60288,4まいが・・・あれっ？,4 becomes...What was it again?
+0x60282,1まいが 2まい,Time to test out my blade. 1 slice of ham becomes 2 slices...
+0x60284,2まいが 3まい,2 slices becomes 3 slices...
+0x60286,3まいが 4まい,3 slices becomes 4 slices...
+0x60288,4まいが・・・あれっ？,"4 slices becomes... Darn, the blade got dull."
 0x6028a,おとまリは みんしゅくヘ どうぞ,"If you ever want to rest, you should stop by the lodge."
 0x6028c,このさきは いきどまリです<4E>はいっては いけません,"This way is a dead end,<49>you cannot pass."
 0x6028e,ドアが ひらいた!,The door opened!
@@ -345,7 +345,7 @@ Pointer[#version],Original,Translated
 0x602aa,あっちこっちを<4E>いじくリまわしちゃ なんねーぞ,They're all over the place!
 0x602ac,にんじゃは くらやみの なかでは<4E>かべに そって あるくのよ,Ninjas likes to walk along the walls in the darkness.
 0x602ae,あっ にんじゃだ!,"<@Hikaru>Ah, a ninja!"
-0x602b0,こどもに みつかるとは<4E>とほほ・・・,"For a kid to find me...heh, oh well."
+0x602b0,こどもに みつかるとは<4E>とほほ・・・,For a kid to actually find me... Aw man...
 0x602b2,なにも はいっていない,There's nothing inside.
 0x602b4,ぬおうっ!？,<@TaiyoSad>Wooaah!?
 0x602b6,フォ フォ フォ<4E>ここを みやぶるとは あっぱれ<4C>ものども かかれっ!,"<@Suzume>Ho ho ho...you did well finding me here.<4C>Come, my comrades!"
@@ -363,14 +363,14 @@ Pointer[#version],Original,Translated
 0x602ce,ロボロボだんの ひとが<4E>おきがえしてたの,I saw a RoboRobo member put on a disguise.
 0x602d0,メダロットしゃでは<4E>さいしんパーツや めずらしいパーツ<4C>それに がいこくから はこんできた<4E>おもしろいアイテムとか<4C>いろんなものを けんきゅうしてるんだ,"The Medarot Company researches a lot of different stuff, like new and unusual parts, as well as items from overseas."
 0x602d2,こうじょうで つかう<4E>パーツが たリないんだ<4C>きみの パーツを<4E>ちょっとだけ かしてくれないか？<*4>,"The factory doesn't have enough parts that we could use, mind lending us yours for a bit?<*4>"
-0x602d4,「くれる」と いったからには<4E>かえさないぞ ハハハハッ,"<@Suzume>Even if you want it, you're not getting anything back. Hahahahaa!"
+0x602d4,「くれる」と いったからには<4E>かえさないぞ ハハハハッ,"<@Suzume>You said yes, so now you're not getting anything back. Hahahahaa!"
 0x602d6,よくぞ みやぶった,<@SuzumeSad>You have a sharp eye.
 0x602d8,わしのメダロットが!<4E>わしのメダロットがっ!!,My Medarot!<4C>My Medarot~!!
-0x602da,ウガーッ,Ugaa~
+0x602da,ウガーッ,Ugaah~
 0x602dc,ちくたいかいは ここで やるんだ,This is the district tournament.
 0x602de,みんな つよそうだなぁ,These guys look tough.
 0x602e0,きみも さんかするのかい？,Are you joining too?
-0x602e2,1かいや2かい かったくらいで<4E>ちょうしに のってんじゃないよ,<@Iseki>Don't get cocky because you won once or twice.
+0x602e2,1かいや2かい かったくらいで<4E>ちょうしに のってんじゃないよ,<@Iseki>Don't get cocky just 'cause you won once or twice.
 0x602e4,ちっくしょう なんで かてないんだよ,<@IsekiSad>Darn! Why can't I ever win?
 0x602e6,きょうは ほんきで おあいてして<4E>さしあげますわ,<@Paddy>I'll come at you with everything I got.
 0x602e8,いやーん ですわ,<@PaddySad>Nooo!
@@ -388,20 +388,20 @@ Pointer[#version],Original,Translated
 0x60300,これをつかえば<4E>こうそくいどうできるぞ,"If you use this, your speed will increase tremendously!"
 0x60302,このアイテムを つかって マップの<4E>いきたいばしょを えらべば<4C>いっしゅんで もくてきのばしょに<4E>とぶことが できるぞ,"With this item, you can fly to any place on the map you've already visited."
 0x60304,このアイテムの テストを<4E>たのまれてくれないか？,Could you test this item out for me?
-0x60306,また なにかあったら おねがいするよ<4C>・・・・・<4E>それにしても おかしいな<4C>いつになったら 「せんぼうきょう」が<4E>とどくのかな？<4C>あれをつかえば みずのうえを<4E>スイスイ いどうできるのに・・・,"Well, if something comes up, I'll let you know.<4C>This is rather strange...<4C>Where's my <f02>Periscope<f00>?<4C>If I had it, I could use it to swim underwater..."
+0x60306,また なにかあったら おねがいするよ<4C>・・・・・<4E>それにしても おかしいな<4C>いつになったら 「せんぼうきょう」が<4E>とどくのかな？<4C>あれをつかえば みずのうえを<4E>スイスイ いどうできるのに・・・,"Well, if something comes up, I'll let you know.<4C>Still, this is rather strange...<4C>When's my <f02>Periscope <f00>arriving?<4C>If I had it, I could use it to swim underwater..."
 0x60308,じぶんのきょうしつが<4E>わからないだと？<4C>2かいの ひだリから2ばんめの<4E>きょうしつだろうが!,"What?! You don't even remember your own classroom?<4C>Go up the stairs, it's the second door from the left!"
 0x6030a,ユウキさまは おヘやで<4E>おくつろぎになっています,Master Yuuki is in his bedroom.
 0x6030c,ユウキさまは ただいま<4E>がいしゅつちゅうで ございます,Master Yuuki is out at the moment.
 0x6030e,ほらっ そうじのじゃまだよっ,"Move, I'm cleaning."
-0x60310,せっかく きれいにした ばしょを<4E>あるかないで おくれ,"Don't walk in here, I went through a lot of trouble cleaning this place."
+0x60310,せっかく きれいにした ばしょを<4E>あるかないで おくれ,"Don't walk around so much, I went through a lot of trouble cleaning this place."
 0x60312,なんだい ぼくに ようじでも<4E>あるのかい？,<@Yuuki>What is it? Is there something you want?
 0x60314,ぼくは つぎのたいかいで<4E>しんせいひんを つかうんだよ<4C>パーツのせいで まけたって<4E>いわれるのは いやだから<4C>きみにも 1セット わけてあげよう,"<@Yuuki>I'm gonna try out a new product in the next tournament.<4C>It's not good to blame your parts if you lose. Here, I'll give you a set too."
 0x60316,ほんたいかいでは じゅんけっしょうで<4E>きみと たたかうことになる<4C>そこまで まけないで<4E>かちすすんでくるんだよ<4C>ほんたいかいで<4E>けっちゃくを つけよう,"<@Yuuki>Listen, in the national tournament, you and I are gonna fight in the semifinals.<4C>You better not lose 'til then.<4C>We'll finally settle it there."
 0x60318,こわれたメダルを なおしたいって？<4C>そうだな むかし<4E>おじいさまに きいたはなしだと<4C>まんげつのよるに いせきのみずうみに<4E>メダルをしずめれば<4C>メダルが ふっかつするらしい<4C>きょうは まんげつじゃないのか？,"<@Yuuki>You want to fix a broken Medal?<4C>Well, a long time ago, my grandpa told me a story that if you place a Medal in the fountain at the Ruins on the night of a full moon, the Medal will be revived.<4C>Isn't tonight a full moon?"
 0x6031a,はやく メダルがなおると いいな<4C>きみが おちこんでいる すがたを<4E>みても うれしくないからな,<@Yuuki>You should hurry and fix your Medal.<4C><@YuukiSad>It bums me out when you're depressed.
 0x6031c,メダロットは そつぎょうしたのさ<4C>・・・<4E>しかたがない<4C>そこまで いうなら<4E>あいてをしてあげても いいよ,<@Yuuki>Your Medarot has grown.<4C>...<49>I guess it's expected.<4C>Feel free to ask for a match anytime.
-0x6031e,くやしくはないさ<4E>さあ うけとリたまえ,"<@Yuuki>Hey, don't look so sad! Take it."
-0x60320,ボクは ライバルとして なさけないよ,<@Yuuki>Don't make me regret calling you my rival.
+0x6031e,くやしくはないさ<4E>さあ うけとリたまえ,<@Yuuki>I've got no regrets! Take this.
+0x60320,ボクは ライバルとして なさけないよ,"<@Yuuki>As your rival, this is a little unsightly of me, huh."
 0x60322,ぼくには メダロットよリ<4E>かわいい ハニーがいるからね<4C>おっと このことは ないしょだよ,"My Medarot is cuter than Honey's.<4C>Oops, that was supposed to be a secret."
 0x60324,にもうさくのいみを しってるかい？<*4>,Do you know what <f02>Nimousaku<f00> means?<*4>
 0x60326,おかねもちって いいねぇ,It must be great to be rich.
@@ -420,7 +420,7 @@ Pointer[#version],Original,Translated
 0x60340,=0x6033e,=0x6033e
 0x60342,=0x6033e,=0x6033e
 0x60344,=0x6033e,=0x6033e
-0x60346,おぼえてらっしゃい!,<@ReikaSad>I'll remember this!!
+0x60346,おぼえてらっしゃい!,<@ReikaSad>You'll pay for this!!
 0x60348,とびらが しまっている,The door is locked.
 0x6034a,=0x60348,=0x60348
 0x6034c,=0x60348,=0x60348
@@ -453,19 +453,19 @@ Pointer[#version],Original,Translated
 0x60382,ロボロボだんが いないから<4E>セレクトたいも いなくてもいいや,"The RoboRobo Gang is gone, so we don't really need the Select Force anymore."
 0x60384,あーあ なつやすみが おわっちゃった,"Aah, summer vacation is over already."
 0x60386,ヒヨコをうるのは ただのしゅみさ,Selling birds is my hobby.
-0x60388,ヒヨコは いつか ニワトリになるんだ<4C>ヒヨコが さきか・・・<4E>ニワトリが さきか・・・<4C>？？？<4E>おじさん なにが いいたいの？<4C>だから ロボロボだんが セ・・・<4C>セ・・・？<4E>セってなに？<4C>セ せ せ せいくらべ べ べんとう<4C>・・・？,"<@Chickseller>All chicks become chickens one day. Which came first? The chick or the chicken?<4C><@HikaruSad>??? What are you trying to say?<4C><@Chickseller>I'm saying the RoboRobo Gang is the Se...<4C><@Hikaru>""Se""...? What do you mean ""Se""?<4C><@Chickseller>Se-sel-selling lots of chicks, am I right??<4C><@HikaruSad>...?"
+0x60388,ヒヨコは いつか ニワトリになるんだ<4C>ヒヨコが さきか・・・<4E>ニワトリが さきか・・・<4C>？？？<4E>おじさん なにが いいたいの？<4C>だから ロボロボだんが セ・・・<4C>セ・・・？<4E>セってなに？<4C>セ せ せ せいくらべ べ べんとう<4C>・・・？,"<@Chickseller>All chicks become chickens one day. But which came first? The chick or the chicken?<4C><@HikaruSad>??? What are you trying to say?<4C><@Chickseller>I'm saying the RoboRobo Gang is the Se...<4C><@Hikaru>""Se""...? What do you mean ""Se""?<4C><@Chickseller>Se-sel-selling lots of chicks, am I right??<4C><@HikaruSad>...?"
 0x6038a,こうえんの いけにおかねを なげると<4E>ねがいが かなうんだって,"If you toss a coin into the fountain, your wish will come true!"
 0x6038c,=0x6038a,=0x6038a
 0x6038e,こどもは いいなあ<4E>なつやすみが あってさ<4C>おっ おじさんは<4E>サボってるんじゃないぞ,"Must be nice to be a kid and still get summer vacation...<4C>What? No, I didn't come here to slack off or anything!"
 0x60390,なんだ 10えんだまか,"Oh cool, a ¥10 coin."
 0x60392,んっ？ これは メダルだ!,Hm? This is a Medal!
-0x60394,メダロットで あそんでみたいでチュ<4C>パーツを かしてほしいで<4E>ちょうだいで くれないでチュか？<*4>,You look like you're into Medarots.<4C>Can I bowwow some parts?<*4>
-0x60396,あリがとうでチュ<4C>きっと おれいするでチュ,Thank you. I will pay you back.
-0x60398,しかたないでチュ<4E>あきらめるでチュ,It's no use! Give up!
-0x6039a,あのときの おにいちゃんでチュ<4E>これは かえすでチュ,"You're that guy! Here, I'll give this back."
-0x6039c,あリがとうでチュ<4E>メダロットは おもしろいでチュ<4C>いっぱい とったから<4E>これは あげるでチュ,Thank you. Medarots are very interesting.<49>Here's a present for helping me.
-0x6039e,ヘんな おじいちゃんから<4E>もらったでチュ<4C>もしかして<4E>おにいちゃんの パーツでチュか？<4C>とられた パーツが かえってきた!,"I got it from some weird old man. Could they be your parts?<4C>Hey, those were my parts that got stolen!"
-0x603a0,ボクも おおきくなったら<4E>メダロッターに なるでチュ,"When I grow up, I will also be a Medarotter!"
+0x60394,メダロットで あそんでみたいでチュ<4C>パーツを かしてほしいで<4E>ちょうだいで くれないでチュか？<*4>,You wook wike you're into Medarots.<4C>Can I bowwow some parts?<*4>
+0x60396,あリがとうでチュ<4C>きっと おれいするでチュ,Thank you. I wiww pay you back.
+0x60398,しかたないでチュ<4E>あきらめるでチュ,Guess it's no use. I'll back off.
+0x6039a,あのときの おにいちゃんでチュ<4E>これは かえすでチュ,"You're that guy! Here, I wiww give this back."
+0x6039c,あリがとうでチュ<4E>メダロットは おもしろいでチュ<4C>いっぱい とったから<4E>これは あげるでチュ,Thank you. Medarots are very intewesting.<49>Here's a pwesent for helping me.
+0x6039e,ヘんな おじいちゃんから<4E>もらったでチュ<4C>もしかして<4E>おにいちゃんの パーツでチュか？<4C>とられた パーツが かえってきた!,I got it from some weird old man.<49>Could they be your parts?<4C>You got your parts back!
+0x603a0,ボクも おおきくなったら<4E>メダロッターに なるでチュ,"When I gwow up, I wiww also be a Medarotter!"
 0x603a2,あれっ？<4E>メダルが おちてる<4C>メダロ・・・なんとかって ゲームに<4E>つかうらしいけど・・・<4C>たしか キララも やってるんだよな<4E>そのメダロ・・ なんとか<4C>ちょっとぐらい やってみよっかな・・<4C>とリあえず ひろったメダルは<4C>セレクトしぶにでも<4E>とどけたほうが いいな<4C>たしか・・・<4C>こうえんをでて まっすぐ うえに<4E>いったところに あったはずだ,"<@Hikaru>Huh? There's a coin on the ground...<4C><@HikaruSad>It looks like the ones they use for that Meda... Meda..? Whatever it is.<4C>I think Kirara said she was getting really into those Meda... whatevers.<4C><@Hikaru>Maybe I should give it a shot too...<4C>In any case, someone must have dropped this, so I should take it to the Select Office just in case.<4C>If I remember correctly... <4C>You can reach it by going straight north from the park entrance."
 0x603a4,これは ロボロボだんのふく<4E>じゃないか？<4C>ワン! ワン!<4C>はっくつげんばで ロボロボだんと<4E>たたかったときに ひろってきたのか,<@Hikaru>Aren't those the RoboRobo Gang's clothes?<4C><@Bonaparte>Woof! Woof!<4C><@Hikaru>Did you pick it up after the battle with the RoboRobo Gang at the excavation site?
 0x603a6,=0x603a4,=0x603a4
@@ -478,6 +478,6 @@ Pointer[#version],Original,Translated
 0x603b4,どこが はじめてなんだよ<4E>だましやがったな<4C><&NAME>は<4E>あんたたちとは ちがうわよ!,<@YanmaSad>How is this guy a beginner?!<49>You guys tricked me!<4C><@Kirara>As if!<49><&NAME> is different from you guys!
 0x603b6,こんかいは うんがよかっただけさ!<4C>つぎも うまくいくとは<4E>かぎらないんだからなっ!!,"<@YanmaSad>...You just got lucky this time! <4C>Don't think next time will be so easy, you got that?!"
 0x603b8,おいおい あいてに なんねーぜ<4C>かわいそうだから<4E>パーツとるのは やめといてやるぜ<4C>いこーぜ<4E>あんまリよわくて しらけちまった,"<@Yanma>Oh, come on! This guy's no match for us!<4C>I'm feeling sorry for you, so we won't bother taking your parts this time. <4C>Let's go, Kubota. If we stick around them, their lameness might start rubbing off on us."
-0x603ba,なんだか たすけられちゃったね<4E>・・・あリがと♥<4C>でも あんなむちゃしちゃダメ<4E>メダロットが かわいそうだわ<4C>キミ メダルとパーツの<4E>あいしょうとか かんがえてる？<4C>メダルとパーツの ぞくせいが<4E>おなじなら メダロットは<4C>パワーアップ!・・・ってしってた？<4C>それとね メダルにだって<4E>こころが あるのよ<4C>かんがえて そだてないと<4E>ダメなこに なっちゃうんだから!<4C>ちょっと じしんついたら<4E>また あいにきて<4C>とっくんしてあ・げ・る,"<@Kirara>Looks like you kinda saved me there.<49>...Thanks. ♥<4C><@KiraraSad>You shouldn't be so reckless though!<49>I feel sorry for your poor Medarot.<4C><@Kirara>Have you thought about the compatibility between your Medal and its parts? If the parts and Medal are a good match, your Medarot will become stronger!<4C>Also, remember that Medals all have a consciousness inside them. If you don't take care and raise them properly, they'll turn out no good!<4C>Come see me again once you've gotten a bit more experience.<49>I'll give you some of my special training!"
+0x603ba,なんだか たすけられちゃったね<4E>・・・あリがと♥<4C>でも あんなむちゃしちゃダメ<4E>メダロットが かわいそうだわ<4C>キミ メダルとパーツの<4E>あいしょうとか かんがえてる？<4C>メダルとパーツの ぞくせいが<4E>おなじなら メダロットは<4C>パワーアップ!・・・ってしってた？<4C>それとね メダルにだって<4E>こころが あるのよ<4C>かんがえて そだてないと<4E>ダメなこに なっちゃうんだから!<4C>ちょっと じしんついたら<4E>また あいにきて<4C>とっくんしてあ・げ・る,"<@Kirara>Looks like you kinda saved me there.<49>...Thanks. ♥<4C><@KiraraSad>You shouldn't be so reckless though!<49>I feel sorry for your poor Medarot.<4C><@Kirara>Have you thought about the compatibility between your Medal and its parts?<4C>If the parts and Medal are a good match, your Medarot will become stronger!<4C>Also, remember that Medals all have a consciousness inside them. If you don't take care and raise them properly, they'll turn out no good!<4C>Come see me again once you've gotten a bit more experience.<49>I'll give you some of my special training!"
 0x603bc,<*0>,
 0x603be,=0x603bc,=0x603bc

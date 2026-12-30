@@ -49,8 +49,8 @@ Pointer[#version],Original,Translated
 0x7405e,ほかのひとの パソコンは<4E>みちゃいけないぞ,<@HikaruSad>I shouldn't mess with other people's computers.
 0x74060,メダロットグッズが やまづみだ,Medarot goods line the shelves.
 0x74062,パーツの じどうはんばいきだ!<4E>だけど ぜんぶ うリきれだ!,It's a vending machine for parts!<49>...But everything's sold out.
-0x74064,メダロットが でます<4E>エサを あたえないでください,Please do not feed the Medarots
-0x74066,きけん!!<4E>うちゅうじんが でます,Danger!! Beware of aliens
+0x74064,メダロットが でます<4E>エサを あたえないでください,Please do not feed the Medarots.
+0x74066,きけん!!<4E>うちゅうじんが でます,Danger!! Beware of aliens!
 0x74068,メダル 「<&BUF01>」 は<4E>レベルアップした!<4C><*4>,<f02><&BUF01><f00> Medal leveled up!<4C><*4>
 0x7406a,=0x74068,=0x74068
 0x7406c,=0x74068,=0x74068
@@ -143,7 +143,7 @@ Pointer[#version],Original,Translated
 0x7411a,<&BUF01> は<4E>こうげきを かわした!<S3c><*4>,<&BUF01> dodged the attack!<S3c><*4>
 0x7411c,<&BUF01> の<4E>うつ こうげき! <&BUF04>!<*4>,<&BUF01>'s Shoot attack! <&BUF04>!<*4>
 0x7411e,<&BUF01> の<4E>ねらいうち こうげき! <&BUF04>!<*4>,<&BUF01>'s Snipe attack! <&BUF04>!<*4>
-0x74120,<&BUF01> は<4E>みかたを おうえんした<*4>,<&BUF01> used a support action!<*4>
+0x74120,<&BUF01> は<4E>みかたを おうえんした<*4>,<&BUF01> supported its ally!<*4>
 0x74122,<&BUF01> は<4E>スピードアップした!!<*4>,<&BUF01>'s speed was boosted!<*4>
 0x74124,<&BUF01> に<4E>おうえんの こうかが なかった<*4>,It had no effect on <&BUF01>.<*4>
 0x74126,ほうねつに せいこうした<4C><*1>,Cooldown succeeded.<4C><*1>
@@ -151,7 +151,7 @@ Pointer[#version],Original,Translated
 0x7412a,<&BUF01> は<4E>チームぜんたいを まもリます!<S3c><*4>,<&BUF01> is guarding its team!<S3c><*4>
 0x7412c,てきのリーダーを たおした<4C><*1>,Defeated the enemy leader!<4C><*1>
 0x7412e,みかたのリーダーが たおれた<4C><*1>,Your leader has been defeated!<4C><*1>
-0x74130,えんごきたいが まもリにはいった!<S1e><*4>,The guard Medarot took the hit!<S1e><*4>
+0x74130,えんごきたいが まもリにはいった!<S1e><*4>,The guarding Medarot took the hit!<S1e><*4>
 0x74132,トラップをしかけた!<4E>しかし すでにせっちされていた!<S3c><*4>,A trap has already been set!<S3c><*4>
 0x74134,<&BUF01> の<4E>ほんたいの きのうがていしした!!<*4>,<&BUF01> shut down!<*4>
 0x74136,<&BUF01> は<4E>ぼうぎょに せいこうした!!<S3c><*4>,<&BUF01>'s defense was successful!<S3c><*4>
@@ -205,7 +205,7 @@ Pointer[#version],Original,Translated
 0x74196,ロボトルを しゃしんに<4E>とらないかい？<*2>,Mind if I take a photo of our Robottle?<*2>
 0x74198,きみの せんリゃくは みきった!<*2>,I've seen through your strategy!<*2>
 0x7419a,ロボトルするべ!<*2>,"Ey, let's Robottle!<*2>"
-0x7419c,とあみで つかまえてやるだ<*2>,You'll be caught in my net!<*2>
+0x7419c,とあみで つかまえてやるだ<*2>,I'll snare you in my net!<*2>
 0x7419e,するっぺよ なっ？<*2>,"You'll Robottle me, won't ya?<*2>"
 0x741a0,するもぐ するもぐ<*2>,"Dig dig dig, let's go!<*2>"
 0x741a2,のらメダロットが あらわれた!<*2>,A stray Medarot appeared!<*2>
@@ -213,11 +213,11 @@ Pointer[#version],Original,Translated
 0x741a6,いくわよっ!<*2>,Let's go!<*2>
 0x741a8,ぼうや どこからでも<4E>かかってらっしゃい<*2>,"I'll take you on any day, boy!<*2>"
 0x741aa,きみと ボクとの かくのちがいを<4E>みせてあげよう<*2>,I'll show you the difference in our abilities.<*2>
-0x741ac,いっくわよーっ!<*2>,Here I go~!<*2>
+0x741ac,いっくわよーっ!<*2>,Here I come~!<*2>
 0x741ae,あんたって まったく めざわリだわ<*2>,You're a real pain in the neck!<*2>
 0x741b0,・・・・・・<*2>,......<*2>
 0x741b2,こてんぱんに してやるぜ!<*2>,I'll beat you to a pulp!<*2>
-0x741b4,よろしく おねがいいたします<*2>,Pleased to meet you.<*2>
+0x741b4,よろしく おねがいいたします<*2>,Pleased to do battle with you.<*2>
 0x741b6,ふむ かかってきたまえ<*2>,Hrm...come at me.<*2>
 0x741b8,なかなか いせいが いいじゃない<*2>,You seem a little strong.<*2>
 0x741ba,ワシと はリあうのは 53ねん<4E>はやいわっ<*2>,You're 53 years too early to face me!<*2>
@@ -229,19 +229,19 @@ Pointer[#version],Original,Translated
 0x741c6,さあっ ドーンと とびこんできなさい<*2>,"Come on now, don't hold back!<*2>"
 0x741c8,どれ まごのせいちょうでも<4E>みてやるかの<*2>,Time to see how my grandson is coming along.<*2>
 0x741ca,オレが かったら ヒヨコかってくれよ<*2>,"If I win, you'll buy a chick, right?<*2>"
-0x741cc,わしが わかいころはだな<4E>しつけが きびしくて・・・<*2>,"Ever since I was a child,<49>I've been doing intense training..<*2>"
-0x741ce,ひとと あらそうのって<4E>あんまリすきじゃないわ<*2>,I never really liked fighting.<*2>
+0x741cc,わしが わかいころはだな<4E>しつけが きびしくて・・・<*2>,"Back in my youth, I've had to do quite the intense training...<*2>"
+0x741ce,ひとと あらそうのって<4E>あんまリすきじゃないわ<*2>,I don't really like fighting.<*2>
 0x741d0,メガネがないと<4E>まえが みえないの・・・<*2>,I can't see anything without my glasses...<*2>
-0x741d2,ワシの しきぼうさばきを<4E>みせてやるぞ<*2>,I will pass judgement on you with my<49>conductor's stick.<*2>
-0x741d4,さあっ ゆうひにむかって<4E>はしるんだっ!<*2>,"Now, let us run to the sunset!<*2>"
-0x741d6,どっちが つよいか じっけんだ!<*2>,Who's stronger? It's an experiment!<*2>
-0x741d8,わたくしの あいてが<4E>つとまリますかな？<*2>,Do you think you're good enough<49>to fight me?<*2>
+0x741d2,ワシの しきぼうさばきを<4E>みせてやるぞ<*2>,Allow me to show you how well I conduct.<*2>
+0x741d4,さあっ ゆうひにむかって<4E>はしるんだっ!<*2>,"Come on, let us run to the sunset!<*2>"
+0x741d6,どっちが つよいか じっけんだ!<*2>,Who's stronger? Let's experiment!<*2>
+0x741d8,わたくしの あいてが<4E>つとまリますかな？<*2>,Do you think you're good enough to match me?<*2>
 0x741da,きみぃ ロボトルで わたしに<4E>かてるつもリかい？<*2>,Do you truly expect to win against me~?<*2>
 0x741dc,オマエ タオス オレ チャンピオン<*2>,I defeat you. I become champion.<*2>
 0x741de,きさまヲ じくうノ はざまニ<4E>とばしてクレルワ<*2>,I'll send you flying into the space-time continuum!<*2>
-0x741e0,ウッ ウァオーン メダルが<4E>つきにみえるぜ<*2>,A-AwooOOooo! Medals... look like... the moon!<*2>
-0x741e2,オ オ オトモダチニ ナリマショウ<*2>,L-l-let's become friends..<*2>
-0x741e4,さあ! しょうぶだ!!<S78><*4>,Now! Let's battle!<*4>
+0x741e0,ウッ ウァオーン メダルが<4E>つきにみえるぜ<*2>,A-AwooOOooo! Medals... look just like... the moon!<*2>
+0x741e2,オ オ オトモダチニ ナリマショウ<*2>,L-L-LET'S BECOME FRIENDS.<*2>
+0x741e4,さあ! しょうぶだ!!<S78><*4>,Okay! Let's battle!<*4>
 0x741e6,ハカイ・・・スル<*2>,<f03>DES... TROY... <f00><*2>
 0x741e8,<*2>,
 0x741ea,<*2>,
@@ -267,25 +267,25 @@ Pointer[#version],Original,Translated
 0x74212,あら ぼうや つよいじゃない<*2>,"My, you're a strong one!<*2>"
 0x74214,てやんでぃっ もってけ どろぼうっ<*2>,"Go on and take it, you thief!<*2>"
 0x74216,せっかく いいしゃしんが とれたと<4E>おもったのに<*2>,"Aww, I almost got a good one...<*2>"
-0x74218,みきっても かてないことも ある!<*2>,Sometimes knowing the strategy isn't enough!<*2>
+0x74218,みきっても かてないことも ある!<*2>,Just knowing the strategy isn't everything!<*2>
 0x7421a,まけることも あるんべ<*2>,"Ey, sometimes you lose, right?<*2>"
 0x7421c,とあみが からまっただ<*2>,My net got tangled...<*2>
 0x7421e,おらの まけけぇ？<*2>,Whuzzat? I lost?<*2>
 0x74220,もぐ もぐ まけもぐ<*2>,"Dig dig dig, I lost...<*2>"
 0x74222,のらメダロットは にげていった!<*2>,The stray Medarot fled!<*2>
 0x74224,のらメダロットは にげていった!<*2>,=0x74222
-0x74226,<&NAME>ったら<4E>なかなか やるじゃない<*2>,"I knew you'd do well, <&NAME>.<*2>"
+0x74226,<&NAME>ったら<4E>なかなか やるじゃない<*2>,"Look at you! You've gotten quite good, <&NAME>.<*2>"
 0x74228,よそういじょうの ウデね ステキよ♥<*2>,You're stronger than I expected ♥!<*2>
 0x7422a,きょうは ちょうしが わるいらしいな<*2>,Seems I'm not at the top of my game today.<*2>
 0x7422c,あらーっ まけちゃったのねーっ<*2>,Ah I lost-!<*2>
-0x7422e,なんであんたなんかに まけちゃうの？<*2>,How could I lose?<*2>
+0x7422e,なんであんたなんかに まけちゃうの？<*2>,How could I lose to you?<*2>
 0x74230,・・・・・・<*2>,......<*2>
 0x74232,てっ てかげんしてやったんだよ!<*2>,I-I was just going easy on you!<*2>
 0x74234,<&NAME>さん<4E>あリがとうございました<*2>,"Thank you, <&NAME>.<*2>"
 0x74236,なかなか やるではないか<*2>,You're pretty good.<*2>
 0x74238,きょうの ところは ひいてあげるわ!<*2>,You got lucky today!<*2>
-0x7423a,ぬうっ このままでは すまさんぞっ<*2>,Nurgh...it can't end like this!<*2>
-0x7423c,うううっ こまったでチュ<*2>,Uuurgh this is bad!<*2>
+0x7423a,ぬうっ このままでは すまさんぞっ<*2>,"Nurgh... No, it can't end like this!<*2>"
+0x7423c,うううっ こまったでチュ<*2>,"Uuurgh, this is bad!<*2>"
 0x7423e,うっ うちゅうじんさまーっ<*2>,Masters! I've failed you!<*2>
 0x74240,ぬうっ ひきあげじゃぁっ<*2>,"Urgh, retreeeat!<*2>"
 0x74242,きょうの ところは かんべんして<4E>あげるわ<*2>,I'll let you off easy this time.<*2>
@@ -297,14 +297,14 @@ Pointer[#version],Original,Translated
 0x7424e,こんかいのは おもしろかったわ<*2>,That was an interesting fight.<*2>
 0x74250,あら・・・ ごめんなさいね<4E><&NAME>くん だったのね<*2>,"Oh it was you, <&NAME>. Sorry about that!<*2>"
 0x74252,おんがくは いいなぁ<*2>,Music is a wonderful thing.<*2>
-0x74254,いいぞ いいぞぉっ!!<*2>,That's it! Looking good!<*2>
-0x74256,きみのほうが つよいと フムフム・・<*2>,You're pretty strong hrm hrm...<*2>
+0x74254,いいぞ いいぞぉっ!!<*2>,That's the spirit! Looking good!<*2>
+0x74256,きみのほうが つよいと フムフム・・<*2>,"I see, I see... Looks like you're the stronger one.<*2>"
 0x74258,こんかいは すなおに まけを<4E>みとめましょう<*2>,I humbly accept defeat.<*2>
 0x7425a,ユーには まけたよ<*2>,I lost to you~?<*2>
 0x7425c,オマエ ツヨイ コレヤル ガンバレ<*2>,You are strong. <49>Take this. Good luck.<*2>
-0x7425e,これデ かったト おもうなヨ<*2>,I thought I win this.<*2>
+0x7425e,これデ かったト おもうなヨ<*2>,Don't think you won just yet.<*2>
 0x74260,ハアッ ハアッ まけちまったぜ<*2>,Hah... Hah... I lost!<*2>
-0x74262,ダカラ オトモダチニ・・・<*2>,<f03>Will you be my friend?<f00><*2>
+0x74262,ダカラ オトモダチニ・・・<*2>,<f03>WILL YOU BE MY FRIEND...?<f00><*2>
 0x74264,<*2>,<*2>
 0x74266,バッ パッ ピッ<4E>バカナーッ!!<*2>,<f03>A... I-I... BZZT-- IMPOSSIBLE...!!<f00><*2>
 0x74268,<*2>,<*2>
@@ -384,11 +384,11 @@ Pointer[#version],Original,Translated
 0x742fc,=0x74280,=0x74280
 0x742fe,=0x74280,=0x74280
 0x74300,<&NAME>は <&BUF02><4E>「<&BUF01>」を てにいれた<*2>,<&NAME> obtained <f02><&BUF01><f00>!<*2>
-0x74302,カン!カン!カン! ロボトルエンド!<4E>さあ これで じかんぎれです!<4C>はんていのけっかを みてみましょう!<S78><4C><S2>はんていのけっか!<4E><&BUF01>の しょうリです!,Ding ding ding! Time is up!<4C>Now to determine the winner!<S78><4C><S02>It looks like... <&BUF01>'s match!
-0x74304,<&NAME>は <&BUF02><4E>「<&BUF01>」を とられた<*2>,<&NAME> handed over <f02><&BUF01><f00>.<*2>
+0x74302,カン!カン!カン! ロボトルエンド!<4E>さあ これで じかんぎれです!<4C>はんていのけっかを みてみましょう!<S78><4C><S2>はんていのけっか!<4E><&BUF01>の しょうリです!,Ding ding ding! Time is up!<4C>Now to determine the winner!<S78><4C><S02>It looks like... <&BUF01> wins the match!
+0x74304,<&NAME>は <&BUF02><4E>「<&BUF01>」を とられた<*2>,<&NAME>'s <f02><&BUF01><f00> was taken away!<*2>
 0x74306,あっ!!!!!!<4E>くまれたメダロットが ひとつもない!<4C>メダロットが できないよー!!<4C><&NAME> は<4E>めいっぱい おちこんだ!!,Ack!! I don't have a single Medarot assembled!<4C>I... I can't go on!!<4C><&NAME> fell into despair!
 0x74308,<&NAME> は<4E>「ロボロボメダル」を てにいれた!<*2>,<&NAME> got a <f02>RoboRobo Medal<f00>!<*2>
-0x7430a,あぁーーーーーーーー!!<4E>こんなところで まけるなんて!<4C>もっと ああして・・・こうして・・・<4E>ぶつぶつぶつ・・・・・・・<4C><&NAME> は<4E>めいっぱい おちこんだ!!,Aaarrgh!! I can't believe I lost in a place like this!<4C>This isn't... how I wanted....<4C>............<4C><&NAME> fell into despair!
+0x7430a,あぁーーーーーーーー!!<4E>こんなところで まけるなんて!<4C>もっと ああして・・・こうして・・・<4E>ぶつぶつぶつ・・・・・・・<4C><&NAME> は<4E>めいっぱい おちこんだ!!,Aaarrgh!! I can't believe I lost at a time like this!<4C>This isn't... how I wanted....<4C>If I had done things differently.... Then I........<4C><&NAME> fell into despair!
 0x7430c,<&NAME> は<4E>ティンペットを てにいれた!!,<&NAME> obtained a Tinpet!
 0x7430e,あれっ!!<4E>ティンペットは そろっているよ!<4C><&NAME> は<4E>ティンペットを もてなかった!!,Huh? You already have too many!<4C><&NAME> did not take the Tinpet!
 0x74310,ここでは つうしんケーブルをつかって<4E>ともだちと あそぶことができます<4C>つうしん しますか？<*4>,You can play with your friends using a Game Link cable here.<4C>Do you want to connect?<*4>
@@ -409,7 +409,7 @@ Pointer[#version],Original,Translated
 0x7432e,ハズレ!<4E>なにもとられずにすんだ! ラッキー!,"Miss! Nothing was taken!<49>Phew, that was close!"
 0x74330,Yボタンでストップしてください!<*4>,Press A to stop the wheel!<*4>
 0x74332,パーツせんたくちゅうです!!<*4>,Choosing parts!<*4>
-0x74334,しかし かんぜんなかたちで<4E>とることができなかった!<*2>,"Despite winning, you could not get a part!<*2>"
+0x74334,しかし かんぜんなかたちで<4E>とることができなかった!<*2>,You were unable to get a part at all!<*2>
 0x74336,<&NAME>は <&BUF02><4E>「<&BUF04>」を てにいれた<*2>,<&NAME> got the <&BUF02> part <f02><&BUF04><f00>!<*2>
 0x74338,<&NAME>は <&BUF02><4E>「<&BUF04>」を とられた<*2>,<&NAME> lost the <&BUF02> part <f02><&BUF04><f00>!<*2>
 0x7433a,メダルは いっぱいで もてなかった!<*2>,You can't carry any more of that Medal!<*2>
@@ -426,10 +426,10 @@ Pointer[#version],Original,Translated
 0x74350,こうさん しますか？<*4>,Do you want to surrender?<*4>
 0x74352,おめでとうございます!<4E>パスワードが すべてそろいました!<4C>4もじをおうぼはがきに かきこんで<4E>イマジニアあてに おおくリください<4C>ちゅうせんで ひかるゲームボーイを<4E>プレゼント いたします!,Congratulations!<49>You've collected all 4 password letters!<4C>Write the password on the included postcard and send it to Imagineer to be entered in a draw for a glow-in-the-dark Game Boy!
 0x74354,<&NAME>のメダルは<4E><&BUF01>のけいけんちをえた!<*2>,<&NAME>'s Medals earned <&BUF01> experience!<*2>
-0x74356,なぐる・がむしゃらにこうかをはっき!<S3c><*4>,Physical attack detected!<S3c><*4>
-0x74358,うつ・ねらいうちにこうかをはっき!<S3c><*4>,Ranged attack detected!<S3c><*4>
+0x74356,なぐる・がむしゃらにこうかをはっき!<S3c><*4>,Trap will activate when physical attack is detected!<S3c><*4>
+0x74358,うつ・ねらいうちにこうかをはっき!<S3c><*4>,Trap will activate when ranged attack is detected!<S3c><*4>
 0x7435a,トラップかいじょを おこなった!<S3c><*4>,Attempted to clear traps!<S3c><*4>
-0x7435c,<&BUF01> は<4E>ダメージかいふくを おこなった!<S3c><*4>,<&BUF01> cleared its damage!<S3c><*4>
+0x7435c,<&BUF01> は<4E>ダメージかいふくを おこなった!<S3c><*4>,<&BUF01> attempted repairs!<S3c><*4>
 0x7435e,=0x7435c,=0x7435c
 0x74360,=0x7435c,=0x7435c
 0x74362,=0x7435c,=0x7435c

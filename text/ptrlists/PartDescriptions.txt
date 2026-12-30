@@ -16,7 +16,7 @@ Heals "Hold" and "Wave" ailments
 Heals "Melt" and "Fire" ailments
 Heals all status ailments
 Blocks "Laser" and "Beam" attacks
-Blocks "Missile" and "Napalm" attacks
+Blocks "Missile" and "Napalm" |attacks
 Blocks "Break" and "Press" attacks
 Blocks special attacks
 Protects allied Medarots
