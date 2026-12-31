@@ -6,7 +6,7 @@ Pointer[#version],Original,Translated
 0x68008,これからは あたらしい<4E>セレクトたいとして がんばるよ,"<@Officer>From here on out, I'll try my best to build a new Select Corps."
 0x6800a,きみも じゅんびに いそがしそうだね,You're probably busy preparing too.
 0x6800c,さいきんは しずかに なったのぉ,It's gotten very quiet recently.
-0x6800e,なんの ようじゃ<4C>こどもは うるさいから きらいじゃ,What do you want? I'm in a bad mood today from all these noisy children!
+0x6800e,なんの ようじゃ<4C>こどもは うるさいから きらいじゃ,What do you want? I don't like dealing with annoying kids!
 0x68010,<*0>,
 0x68012,なんのようじゃ はやく すませてくれ,What do you want? Just say it already!
 0x68014,んっ あリがとうな<4C>・・・また こいよ,Hmm thank you very much. ...Come again sometime.
@@ -43,7 +43,7 @@ Pointer[#version],Original,Translated
 0x68052,キララと なかよくして あげてね,I'll bring you and Kirara close.
 0x68054,かってに ひとのうちに はいって<4E>いいと おもってるの？,"<@Iseki>What, you think you can just walk into people's houses without permission?"
 0x68056,こんどは まけないんだからね,<@Iseki>I won't lose this time.
-0x68058,な な なんかよう？<4C>かっ かってに ひとのうちに<4E>はいんないでよね・・・<4C>きたけリゃ きても いいけどさ,<@IsekiSad>Wh-what do you want?<4C><@Iseki>Don't just waltz into other people's houses.<49>Try asking first...
+0x68058,な な なんかよう？<4C>かっ かってに ひとのうちに<4E>はいんないでよね・・・<4C>きたけリゃ きても いいけどさ,<@IsekiSad>Wh-what do you want?<4C><@Iseki>Don't just waltz into other people's houses.<49>Not that I mind you coming over but...
 0x6805a,うが・・・,<@KubotaSad>Guh...
 0x6805c,=0x6805a,=0x6805a
 0x6805e,=0x6805a,=0x6805a
@@ -66,9 +66,9 @@ Pointer[#version],Original,Translated
 0x68080,メダロットの がっしょうたいだ!<4E>それいけっ!,<@Music>The Medabot choir is starting! Let's go!
 0x68082,これからも はリきって<4E>しきを するぞ,<@Music>Now I can conduct much more efficiently!
 0x68084,まだ じゅんびちゅうなんだ,"<@ScienceSad>Excuse me, I'm still setting things up."
-0x68086,メダルを しんか させてみないか？,Has your Medal evolved yet?
+0x68086,メダルを しんか させてみないか？,Care to let me evolve your Medal for you?
 0x68088,・・・・・,.....
-0x6808a,もしかして せんせいの いうことが<4E>しんじられないのか？<4C>それなら せんせいの メダルできせきを みせてあげよういいかい？<4C>メダルを きれいに みがいて<4E>とくしゅな えきたいにつけるだけ,"Perhaps you don't believe me?<4C>In that case, how about you let me handle your Medal for you? We could do it at my workshop.<4C>I'll polish your Medal 'til it's squeaky clean, all it takes is to put a little special liquid on it."
+0x6808a,もしかして せんせいの いうことが<4E>しんじられないのか？<4C>それなら せんせいの メダルできせきを みせてあげよういいかい？<4C>メダルを きれいに みがいて<4E>とくしゅな えきたいにつけるだけ,"Perhaps you don't believe me?<4C>In that case, how about I demonstrate for you with my own Medal?<4C>All you have to do polish the Medal 'til it's squeaky clean, and put a little special liquid on it."
 0x6808c,んっ？<4C>いつもよリ けむリが おおいぞ？<4C>ぼんっ,Hm? Was there always this much smoke?<4C>*cough*
 0x6808e,ああっ しっぱいだ!,Aah! I failed!
 0x68090,ロボトルの じっけんに<4E>つきあってくれないかい？<*4>,<@Science>Care to help me with a robattle experiment?<*4>
@@ -123,9 +123,9 @@ Pointer[#version],Original,Translated
 0x680f2,キャーッ!!,Eeeek!!
 0x680f4,おはよっ <&NAME><4C>なんだよ キララ びっくリさせるなよ<4C>それって メダロットの<4E>メダルじゃない？<4C>ロボトルなんて どこが<4E>おもしろいんだって いってたくせに<4C>「キララがやってるから」<4E>なんていえないよな・・・<4C>なんかいった？<4C>い いやべつに<4C>ねっ おしえてあげようか？<*4>,"<@Kirara>Good morning, <&NAME>!<4C><@HikaruSad>Whoa! Don't startle me like that, Kirara.<4C><@Kirara>Hey... Isn't that a Medal?<49>You were just saying a few days ago that Medabots were sooo lame!<4C><@DarkSad>(Ugh... I can't just say I picked it up because of her...)<4C><@Kirara>Hey, did you just say something?<4C><@Hikaru>N-no, nothing.<4C><@Kirara>You totally did! <49>Could you repeat that again?<*4>"
 0x680f6,あらっ きょうは やけに<4E>すなおじゃない,<@Kirara>Heehee! You're being more honest than usual today.
-0x680f8,ごうじょう はらなくっても いいのよ<4C>ちゃんと きほんから<4E>おしえてあげるから,"<@KiraraSad>You don't have to be so stubborn, y'know.<4C><@Hikaru>Sorry, I'll tell you the whole story later..."
+0x680f8,ごうじょう はらなくっても いいのよ<4C>ちゃんと きほんから<4E>おしえてあげるから,"<@KiraraSad>You don't have to be so stubborn, y'know.<4C><@KiraraSad>I'll even teach you the basics."
 0x680fa,こうえんで まってるからね<4E>わすれずに くるのよ,<@Kirara>I'll be waiting for you at the park after school. Don't forget to come!
-0x680fc,あしたから なんごくのしま<4E>ジャワとうか・・・<4C>まなつの たいようが<4E>ぼくをまってるんだ,"<@Yuuki>By this time tomorrow, I'll be on a plane to the southern island of Java..."
+0x680fc,あしたから なんごくのしま<4E>ジャワとうか・・・<4C>まなつの たいようが<4E>ぼくをまってるんだ,"<@Yuuki>By this time tomorrow, I'll be on a plane to the southern island of Java...<4C>The midsummer sun awaits me!"
 0x680fe,まえのせきの ふたリは<4E>ユウキと パディ<4C>つうしょう おかねもちコンビね<4C>うしろのふたリは ヤンマと クボタ<4E>いつも わるさをしているワルガキよ<4C>あなた キララと おさななじみ<4E>なんですって？<4C>もうチューは した？<4E>・・・って<4C>なんで あたしが こんなこと<4E>せつめいしなくちゃなんないのよ!<4C>この イセキさまに むかって<4E>いいどきょうじゃない!<4C>あんたなんか クボタと ヤンマを<4E>つかって こてんぱんに<4C>のしちゃうことだって<4E>できるんだからね,"<@Iseki>The two at the front of the class are Yuuki and Paddy.<4C>They're your usual rich kid couple.<4C>The two in the back are Yanma and Kubota.<4C>They're always getting in trouble with the teachers.<4C>Kirara is your childhood friend, right?<4C>Have you kissed yet?<4C>....Wait.<4C><@IsekiSad>Why am I the one explaining this to you?!<4C><@Iseki>You've got a lot of nerve talking to me, the great Iseki!<4C>I could get Yanma and Kubota to beat you into a pulp any day of the week!"
 0x68100,これから まいにち<4E>メダロットであそべる,"<@Kubota>Now that school's out, we can play with Medabots every day."
 0x68102,クボタ! かえったら<4E>こうえんで ロボトルだぜ,<@Yanma>Kubota! We're going to robattle at the park after school!
@@ -159,7 +159,7 @@ Pointer[#version],Original,Translated
 0x6813a,あら あリがとうね<4C>かわリに これをもっていってあげてね,"<@Librarian>Ah thank you, here's this in return."
 0x6813c,どくしょって ほんとうに いいわよね,<@Librarian>Reading is really good!
 0x6813e,せんせいなら きょうしつに いるわよ<4C>リかのせんせいなら リかしつ<4C>おんがくのせんせいなら<4E>おんがくしつね,"If you're looking for the teachers, they're probably in their classrooms.<4C>The science teacher is usually in the chemistry lab, and the music teacher is in the music room."
-0x68140,こうちょうせんせいって<4E>こわいかお してるよね,The principal is scary...
+0x68140,こうちょうせんせいって<4E>こわいかお してるよね,The principal looks scary...
 0x68142,=0x68140,=0x68140
 0x68144,こうちょうせんせいも<4E>メダルもってるんだ<4C>まえに ポケットに いれるところ<4E>みちゃったんだ,Guess what? The principal has a Medal too.<4C>I spotted him taking it out of his pocket earlier.
 0x68146,メダロットで そらがとべたら いいな,It would be cool if you could hitch a ride with a flying Medabot...
@@ -179,7 +179,7 @@ Pointer[#version],Original,Translated
 0x68162,ちょうしは どうだね？,<@Principal>How is it?
 0x68164,やすいよっ うまいよっ!,It's tasty! It's cheap! Come right up!
 0x68166,=0x68164,=0x68164
-0x68168,おめん かってけ,Come up and buy some cotton!
+0x68168,おめん かってけ,Come on up and buy some masks!
 0x6816a,=0x68168,=0x68168
 0x6816c,わたあめ めちゃくちゃ かるいぞ,Cotton candy is really light.
 0x6816e,=0x6816c,=0x6816c
@@ -190,7 +190,7 @@ Pointer[#version],Original,Translated
 0x68178,しんじるものは すくわれるので<4E>あーリます<4C>おさいせんに<4E>50円はらいますか？<*4>,Those who have faith will be saved.<4C>Will you please donate ¥50 as an offering?<*4>
 0x6817a,カラン カラン<4E>いいことが あリますように,*clang* *clang*<49>May your life be blessed with fortune....
 0x6817c,=0x6817a,=0x6817a
-0x6817e,ぼくが いちばんに きまっているさ,<@Yuuki>I'll go first.
+0x6817e,ぼくが いちばんに きまっているさ,<@Yuuki>Everyone knows I'm the best.
 0x68180,たいしたこと ないでチュね<4C>そ そんな ばかな,<@Yuuki>That wasn't so hard.<4C><@YuukiSad>N-no... Impossible!
 0x68182,ひきょうだぞ すがたを みせろ!<4C>こんな まけかたは<4E>みとめないからな!,"<@Yuuki>Show yourself, you coward!<4C>I won't lose like this!"
 0x68184,こリないな おまえは,"<@Yanma>You never learn, do you?"
@@ -260,12 +260,12 @@ Pointer[#version],Original,Translated
 0x68204,=0x68202,=0x68202
 0x68206,しつれいね ひとちがいよ<4C>さっきまで おんなのこが いたけど<4E>どこかに いっちゃったわ,"Sorry, I mistook you for someone else. There was a girl here a while ago but it looks like she went somewhere else."
 0x68208,さびしいなぁ・・・<4C>ほら しあわせの あおいヒヨコだ<4C>おたがい いいことが あるといいなぁ,"<@Chickseller>You look quite lonely...<4C><@ChicksellerSad>Here, this baby chick will cheer you up. Let's both hope for the best."
-0x6820a,あっ <&NAME><4C>はなしが あるんだけど いいかな？<4C>・・・この あいだは あリがとう<4C>いいそびれちゃって ごめんね<4C><&NAME>ってさ すっごく<4E>かっこよくなったよ<4C>むかしは わたしのほうが<4E>おねえさん みたいだったけどね<4C>あのね・・・<4C>いまさら こんなこと いうのも<4E>ヘんなんだけど<4C>・・・・・・<4C>つきあって ほしいの<4C>どこに？<4C>ばっ ばっ ばかじゃないのっ!？<4C>つきあってって いったら<4E>きまってるじゃない!<4C>あっ そのことか<*4>,"<@Kirara>Ah, <&NAME>. <4C>Can I talk to you for a sec?<4C>...Thank you for helping me. I'm sorry I didn't tell you before.<4C>You've honestly gotten a lot cooler, <&NAME>.<4C>Even though I always tried to be more like an older sister...<4C>Um... It feels weird to say this but...<4C>I want to go out with you.<4C><@Hikaru>Where?<4C><@KiraraSad>A-are you stupid!?<4C>It's a yes or no question!<4C><@HikaruSad>Ah, you meant that.<*4>"
+0x6820a,あっ <&NAME><4C>はなしが あるんだけど いいかな？<4C>・・・この あいだは あリがとう<4C>いいそびれちゃって ごめんね<4C><&NAME>ってさ すっごく<4E>かっこよくなったよ<4C>むかしは わたしのほうが<4E>おねえさん みたいだったけどね<4C>あのね・・・<4C>いまさら こんなこと いうのも<4E>ヘんなんだけど<4C>・・・・・・<4C>つきあって ほしいの<4C>どこに？<4C>ばっ ばっ ばかじゃないのっ!？<4C>つきあってって いったら<4E>きまってるじゃない!<4C>あっ そのことか<*4>,"<@Kirara>Ah, <&NAME>. <4C>Can I talk to you for a sec?<4C>...Thank you for helping me. I'm sorry I didn't tell you before.<4C>You've honestly gotten a lot cooler, <&NAME>.<4C>Even though I always tried to be more like an older sister...<4C>Um... It feels weird to say this but...<4C>I want to go out with you.<4C><@Hikaru>Where?<4C><@KiraraSad>A-are you stupid!?<4C>It's a yes or no question!<4C><@HikaruSad>Ah, you meant <f02>that<f00>.<*4>"
 0x6820c,ほんと・・・？<4C><&NAME>って<4E>ゆうめいに なっちゃったから<4C>わたしなんか どうでも<4E>いいんじゃないかって おもってた<4C>うれしい,"<@Kirara>Really...?<4C>You've become quite famous, <&NAME>.<4C><@KiraraSad>I thought you wouldn't bother with me because of that.<4C>I'm glad I was wrong."
-0x6820e,そうだ たすけてもらった おれいが<4E>したいんだけど<4C>ちょっと めをつぶってくれる？,"<@Kirara>I wanted to give you something for saving me, could you close your eyes for a second?"
+0x6820e,そうだ たすけてもらった おれいが<4E>したいんだけど<4C>ちょっと めをつぶってくれる？,"<@Kirara>I wanted to give a reward for saving me, could you close your eyes for a second?"
 0x68210,ま<4C>まさか これって？<4C>チュッ♥<4C>・・・<4C>おとだけ・・・？<4C>ワンワンッ<4C>わんわん？,"<@Dark>C-could it be?<4C><@None><f02>(smooch<f00>♥)<4C><@Dark>...<4C>Just the sound...?<4C><@Bonaparte>Woof woof!<4C><@Dark>""Woof woof""?"
-0x68212,どうしても ボナパルトに<4E>おれいがしたくてね<4C>だって たすけてくれたのは<4E>ボナパルトだもんねーっ♥<4C>ワンッ ワンッ<4C>だっ だましたなーっ!<4C><&NAME>に なんて<4E>いってないじゃない<4C>きたいしたんだからなっ!,"<@Kirara>I wanted to thank Bonaparte, he's the one who let you know I was in trouble after all.<4C><@Bonaparte>Woof woof!<4C><@HikaruSad>Y-you tricked me!<4C><@Kirara>Don't say that, <&NAME>!<49>I did want you to come after all."
-0x68214,ご ごめんね<4C>せっかく とぼけてくれてるのに<4E>ばかなこと いっちゃって<4C>このことは わすれて<4C>じゃあね,"<@HikaruSad>I-I'm sorry, I can't...<4C><@Kirara>I see, I just said something silly, Don't worry about it.<4C>Forget I said it, will you? See ya."
+0x68212,どうしても ボナパルトに<4E>おれいがしたくてね<4C>だって たすけてくれたのは<4E>ボナパルトだもんねーっ♥<4C>ワンッ ワンッ<4C>だっ だましたなーっ!<4C><&NAME>に なんて<4E>いってないじゃない<4C>きたいしたんだからなっ!,"<@Kirara>I wanted to thank Bonaparte, he's the one who let you know I was in trouble after all.<4C><@Bonaparte>Woof woof!<4C><@HikaruSad>Y-you tricked me!<4C><@Kirara>I didn't say the reward was for you, <&NAME>.<4C><@HikaruSad>But you got my hopes up!"
+0x68214,ご ごめんね<4C>せっかく とぼけてくれてるのに<4E>ばかなこと いっちゃって<4C>このことは わすれて<4C>じゃあね,"<@KiraraSad>I-I'm sorry...<4C><@Kirara>I was just teasing a little but maybe I said something dumb.<4C>Just forget about it, okay? See ya around."
 0x68216,=0x68214,=0x68214
 0x68218,なあ いいのか？<4C>そうか おまえには おまえの<4E>いきかたが あるものな・・・,"<@Chickseller>Was that okay?<4C><@ChicksellerSad>I see, there's someone else in your life..."
 0x6821a,むこうで おまえを まってるって<4E>おんなのこに あったぞ,<@Chickseller>I saw a girl waiting for you back there.
@@ -288,10 +288,10 @@ Pointer[#version],Original,Translated
 0x6823c,あしもとに なにか おちている,Something fell at your feet.
 0x6823e,さっきの にんぎょがいる,I saw a mermaid here a while ago.
 0x68240,=0x6823e,=0x6823e
-0x68242,コンニチハ,Hello.
+0x68242,コンニチハ,HELLO.
 0x68244,=0x68242,=0x68242
 0x68246,このビルは おっきいなぁ,This is one large building.
-0x68248,ケガはないか ぼうず？<4C>あれっ？<4E>ヒヨコうリのおじさん？<4C>まったく きせきだな<4C>あんなでっかいビルが こわれたのに<4E>かすリキズひとつ ないとはな<4C>ねえねえ おじさん<4E>こんなところで なにしてるの？<4C>それとも ほんとうに<4E>うちゅうじんでも いたのか？<4C>なんで そんなことしってるの？,"<@Chickseller>Are you okay, boy?<4C><@Hikaru>Huh? You're the chick seller.<4C><@Chickseller>It's a miracle you came out of there unscathed.<4C><@Hikaru>Hey, old man.<4C><@Chickseller>What are you doing here anyway?<49>And are there really aliens?<4C><@HikaruSad>...Why do you know about that?"
+0x68248,ケガはないか ぼうず？<4C>あれっ？<4E>ヒヨコうリのおじさん？<4C>まったく きせきだな<4C>あんなでっかいビルが こわれたのに<4E>かすリキズひとつ ないとはな<4C>ねえねえ おじさん<4E>こんなところで なにしてるの？<4C>それとも ほんとうに<4E>うちゅうじんでも いたのか？<4C>なんで そんなことしってるの？,"<@Chickseller>Are you okay, boy?<4C><@Hikaru>Huh? You're the chick seller.<4C><@Chickseller>It's a miracle you came out of there unscathed.<4C><@Hikaru>Hey, old man.<4C><@HikaruSad>What are you doing here anyway?<49>And are there really aliens?<4C><@Chickseller>...Why do you know about that?"
 0x6824a,・・・<4E>ふっ<4C>なるほど そういうことも あるんだな<4C>もうすぐ ひがくれる<4C>ねえってば<4C>あとのことは おとなに まかせて<4E>こどもは かえリな<4C>こたえてよ おじさん<4C>おまえの かえリを<4E>まってるひとが いるだろ!!<4C>う ・・うん<4E>じゃあ かえろっかな,"<@Chickseller>...<49>Hmph. I see, so they do exist.<4C>The sun will be setting soon.<4C>Let the adults handle the rest, you kids should head home.<4C><@Hikaru>Answer me, old man.<4C><@Chickseller>Don't you have a family waiting for you to come home?!<4C><@Hikaru>Yeah... <49>You're right. I'll be heading home then."
 0x6824c,なあ ぼうず このはしはな・・・・<4E>こんなふうに なってるんだぞーっ,"Hey boy, check out what I can do to this bridge!"
 0x6824e,あっ<4E>はしがなくなった!!<4C>なーんで こんなもんが<4E>あるんだろうなーっ？,<@HikaruSad>What the? The bridge is gone!<4C>How did that happen?
@@ -333,7 +333,7 @@ Pointer[#version],Original,Translated
 0x68296,このビルの どこかに<4C>メダロットを ぼうそうさせている<4E>パソコンが あるはずだ<4C>はやく とめないと<4E>たいヘんなことに なってしまうぞ,There should be a computer somewhere in this building that's causing the Medabots to go berserk.<4C>Hurry and stop it before it gets out of hand.
 0x68298,ぼくたちは ここで メダロットを<4E>つくらされているんだ<4C>あぶない メダロットなんて<4E>つくリたくないよ,We're being forced to create new Medabots.<4C>I don't want to make a harmful Medabot...
 0x6829a,なかで なにかが うごめている,Something is crawling around inside.
-0x6829c,な なんだよ<4C>いいじゃない どこに いようと<4E>あたしたちの かってでしょ？<4C>そうだ・・・<4C>そうだ そうだ!<4C>すこしは てつだわせて くれよ<4C>オレたち ほとんど でばんない・・・<4C>なっ<4C>これやるからさ,"W-what?<4C>This is no good. How are we supposed to make our big entrance now?<4C>That's right...<4C>Yeah, that's right!<4C>Let us help you a little bit.<4C>It's almost our turn to fight...<4C>Fi-<4C>Let's do this."
+0x6829c,な なんだよ<4C>いいじゃない どこに いようと<4E>あたしたちの かってでしょ？<4C>そうだ・・・<4C>そうだ そうだ!<4C>すこしは てつだわせて くれよ<4C>オレたち ほとんど でばんない・・・<4C>なっ<4C>これやるからさ,"W-what?<4C>This is no good. How are we supposed to make our big entrance now?<4C>That's right...<4C>Yeah, that's right!<4C>Let us help you a little bit.<4C>We barely get to do anything...<4C>Hey.<4C>We'll give you this."
 0x6829e,うわぁっ!？,Uwaaah!?
 0x682a0,た たすけて ロボーッ!,"<@GruntSad>H-help me, robo!"
 0x682a2,ぼうそうシステムを<4E>かいじょしますか？<*4>,Shut off the rampage system?<*4>
@@ -344,12 +344,12 @@ Pointer[#version],Original,Translated
 0x682ac,ビルを おおっていた バリアは<4E>きえたようだ,Looks like the barrier covering the building disappeared.
 0x682ae,フォ フォ フォ<4E>このさきには いかせんぞ<4C>ちょっと まちなっ!!,<@Kakashi>Ho ho ho. I won't let you pass beyond this point.<4C><@Iseki>Hold it!!
 0x682b0,ここは あたしたちに<4E>まかせてもらうか<4C>おうか・・・<4C>おうよ!<4C>フォ フォ フォ<4E>ザコが わらわらと でてきおったな<4C>ザ ザコとは なんだよ!<4C>なんだよ・・・,"<@Iseki>Leave this area to us.<4C><@Yanma>Let's do it...<4C><@Kubota>Let's do this!<4C><@Kakashi>Ho ho ho! A bunch of small fry like you think you can defeat us?<4C><@IsekiSad>What do you mean ""small fry""?!<4C><@KubotaSad>I'm not a small fry..."
-0x682b2,クボタ おまえ ほんとうに それしか<4E>いわないな<4C>ないな・・・<4C>・・・・・・・・・<4C>う うるさい こどもたちだわいっ!<4E>ものども かかれいっ!<4C>ん？<4E>また わしひとリか・・・,"<@Iseki>Kubota, is that really all you can say?<4C><@Kubota>""can say""............<4C><@Kakashi>Annoying children! Come, my comrades!<4C><@KakashiSad>... Huh? Am I alone again?"
-0x682b4,あとは まかせたよ!<4C>ザコとは なんだよ!,"<@Iseki>We'll leave the rest to you!<4C><@KubotaSad>...What is a ""small fry""?!"
+0x682b2,クボタ おまえ ほんとうに それしか<4E>いわないな<4C>ないな・・・<4C>・・・・・・・・・<4C>う うるさい こどもたちだわいっ!<4E>ものども かかれいっ!<4C>ん？<4E>また わしひとリか・・・,"<@Iseki>Kubota, is that really all you can say?<4C><@Kubota>Small fry............<4C><@Kakashi>Annoying children! Come, my comrades!<4C><@KakashiSad>... Huh? Am I alone again?"
+0x682b4,あとは まかせたよ!<4C>ザコとは なんだよ!,"<@Iseki>We'll leave the rest to you!<4C><@KubotaSad>...What did he mean by ""small fry""?!"
 0x682b6,・・・ど どうしたんだ クボタ？,"<@Yanma>...W-what's wrong, Kubota?"
-0x682b8,いやーっ やっと かつやくできたな<4C>たな・・・<4C>ほんとっすね あねご<4C>あっ まだ うつってるじゃない<4C>じゃない・・・<4C>えっ!？<4E>や やべーっ!!,"<@Yanma>Yeah, you've done it now, Sis!<4C><@Iseki>It now...<4C><@Kubota>You're awesome, Big Sis!<4C><@Iseki>Hey, don't celebrate just yet.<4C><@Yanma>Just yet...<4C><@Kubota>Huh!? Uh oh!!"
-0x682ba,ここから さきには<4E>いかせないでチュよ<4C>でチュ？ でチュだと・・・？<4C>お おまえか!？<4C>ボクを ボコボコにして すがたを<4E>みせなかった ひきょうものは!？,"<@Daichi>I won't wet you pass!<4C><@HikaruSad>""wet you pass?"" Wait, so you...?<4C><@Hikaru>You're that coward from the tournament!?"
-0x682bc,あらぁ このこが ユウキちゃんを<4E>ボッコボコにした こなの？<4C>かわいくないから おしおき しちゃう<4C>ぼくちゃんは ひきょうものじゃ<4E>ないでチュ<4C>ちゃんと あのばしょに いたでチュ<4C>ぼくちゃんは あのとき・・・,<@Paddy>What's this? This is the one who bullied my Yuuki?<4C><@Yuuki>Time for some punishment.<4C><@DaichiSad>I'm not a coward!<4C><@Daichi>I was somewhere else during that time...
+0x682b8,いやーっ やっと かつやくできたな<4C>たな・・・<4C>ほんとっすね あねご<4C>あっ まだ うつってるじゃない<4C>じゃない・・・<4C>えっ!？<4E>や やべーっ!!,"<@Yanma>Yeah, you've done it now, Sis!<4C><@Kubota>Done it now...<4C><@Kubota>You're awesome, Big Sis!<4C><@Iseki>Hey, don't celebrate just yet.<4C><@Kubota>Just yet...<4C><@Yanma>Huh!? Uh oh!!"
+0x682ba,ここから さきには<4E>いかせないでチュよ<4C>でチュ？ でチュだと・・・？<4C>お おまえか!？<4C>ボクを ボコボコにして すがたを<4E>みせなかった ひきょうものは!？,"<@Daichi>I won't wet you pass!<4C><@HikaruSad>""wet you pass?"" Wait, are you...?<4C><@Hikaru>You're that coward from the tournament!?"
+0x682bc,あらぁ このこが ユウキちゃんを<4E>ボッコボコにした こなの？<4C>かわいくないから おしおき しちゃう<4C>ぼくちゃんは ひきょうものじゃ<4E>ないでチュ<4C>ちゃんと あのばしょに いたでチュ<4C>ぼくちゃんは あのとき・・・,<@Paddy>What's this? This is the one who bullied my Yuuki?<4C><@Paddy>Time for some punishment.<4C><@DaichiSad>I'm not a coward!<4C><@Daichi>I was somewhere else during that time...
 0x682be,ここでチュ!!,<@Yuuki>Here!!
 0x682c0,わかるかぁっ!!,<@Yuuki>Now do you get it!?
 0x682c2,な なんででチュ？<4C>うるさいっ!<4E>ここで しょうぶをつけてやる!,<@Daichi>W-why do you keep suspecting me?<4C><@Yuuki>Shut up and fight me!
@@ -362,7 +362,7 @@ Pointer[#version],Original,Translated
 0x682d0,ちらしましょう あくの はな,<@Beauty><f02>And disperse the flower of evil!
 0x682d2,てんから まいおリた びしょうじょ<4E>メダロッター「コマチ」,"<@Beauty><f02>The beauty that flies down from the heavens...<4C>It is I, the Masked Beauty!"
 0x682d4,ただいま さんじょう!!,<@Beauty><f02>On the scene!!
-0x682d6,わたしが いるかぎリ まちの<4E>ヘいわは みだれさせはしないわ!<4C>ちょっと!!<4E>どっちをみて ポーズきめてるのよ!,"<@Beauty><f02>As long as I'm around, no one shall disturb the order of peace!<f00><4C><@ReikaSad>Hey!<49>Decide on a pose already!"
+0x682d6,わたしが いるかぎリ まちの<4E>ヘいわは みだれさせはしないわ!<4C>ちょっと!!<4E>どっちをみて ポーズきめてるのよ!,"<@Beauty><f02>As long as I'm around, no one shall disturb the order of peace!<f00><4C><@ReikaSad>Hey!<49>What's with that pose you're doing!"
 0x682d8,こまかいことは きにしないで<4E>おばさん!<4C>おっ おばさんですってぇっ!？<4C>そうよ お・ば・さ・ん<4C>ええーい うるさい こどもたちだ<4E>おまえたち やっておしまい,"<@BeautySad>Don't stress the small stuff, old hag!<4C><@ReikaSad>O-old hag!?<4C><@Beauty>That's right, o-l-d h-a-g.<4C><@Reika>Argh, you noisy children! I'll teach you a lesson!"
 0x682da,ロボロボッ ロボロボッ,<@Grunt>Roborobo roborobo.
 0x682dc,はいっ いくであリますっ!<4C>いくわよっ!,"<@Minori>Yes, here I come, sir!<4C>Here I come!"
@@ -399,8 +399,8 @@ Pointer[#version],Original,Translated
 0x6831a,やまの てっぺんの おんせんで<4E>おさるの メダロットを みたわよ,I saw monkey Medabots relaxing in the hot spring at the top of the mountain.
 0x6831c,やまおくで きんたろうが<4E>クマと スモウを とってたんだ,Kintarou sumo wrestled a bear on the mountain.
 0x6831e,=0x6831c,=0x6831c
-0x68320,やまおくで きんたろうが<4E>クマに なげとばされてたんだ,Kintarou flung a bear on the mountain.
-0x68322,このダムは ひとくいダムなんだ<4C>あそこにあいてる くちから<4E>ひとを のみこんだんだ,This dam eats people.<4C>The entrance opens and gulps people down!
+0x68320,やまおくで きんたろうが<4E>クマに なげとばされてたんだ,Kintarou got flung by a bear on the mountain.
+0x68322,このダムは ひとくいダムなんだ<4C>あそこにあいてる くちから<4E>ひとを のみこんだんだ,This dam sucks people in.<4C>The entrance opens and gulps people down!
 0x68324,ばかだ カーッ,"<@Suzume>Are you stupid, caw-caw?"
 0x68326,あっ 100円みっけ,"Ah, I found ¥100!"
 0x68328,なんだ メダルか・・・<4E>こんなの いらないや,"Oh, it's a Medal... I don't need this!"
@@ -453,7 +453,7 @@ Pointer[#version],Original,Translated
 0x68384,=0x68382,=0x68382
 0x68386,うみの どうくつには<4E>おたからが ねむっているらしい,It seems there is some kind of treasure hidden within the sea cave.
 0x68388,あっ きみ <&NAME>だろ？<4C>サイン ちょうだい,"Oh, are you <&NAME>?<4C>Can I have your autograph?"
-0x6838a,いそがしい いそがしい,Busy busy.
+0x6838a,いそがしい いそがしい,Busy busy...
 0x6838c,こどもは ほかの ばしょで<4E>あそんでいなさい,"Go play somewhere else, kid."
 0x6838e,メダロットで あそびたいよ,I want to play with Medabots.
 0x68390,この ビルには<4E>けいほうそうちが ついているんだ,This building is equipped with an alarm system.
@@ -510,7 +510,7 @@ Pointer[#version],Original,Translated
 0x683f6,ひぃぇぇーーぇぇっ<4E>かんべんしてくださいよーっっ,Eeeeeek! I surrender!
 0x683f8,そうだろう そうだろう<4E>こわくて かかってこれないだろう,"That's right, I knew you'd be too scared to face me!"
 0x683fa,カワムラが なにかおとしていった,Kawamura dropped something.
-0x683fc,まちな!!<4C>ヤンマとクボタが せわになったってな<4E>たっぷリ れいをさせてもらうわ,Hold it right there!!<4C>I wanted to thank you for taking care of Yanma and Kubota!
+0x683fc,まちな!!<4C>ヤンマとクボタが せわになったってな<4E>たっぷリ れいをさせてもらうわ,<@Iseki>Hold it right there!!<4C>I wanted to thank you for taking care of Yanma and Kubota!
 0x683fe,つよいんだっら つよいっていえよな!<4E>とんだ ヘマやらかしたわ,"Unbelievable! If you're strong, then say that you are!"
 0x68400,ぜったいに ここはとおせないロボ,"<@Grunt>I won't let you pass, robo!"
 0x68402,いまのは なしロボ<4E>なんにも なかったロボ,"<@GruntSad>Th-that doesn't count, robo.<49>Nothing happened here, robo."
