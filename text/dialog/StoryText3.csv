@@ -20,8 +20,8 @@ Pointer[#version],Original,Translated
 0x68024,さっき キララちゃんが きていたぞ<4C>おまえを さがして うみのほうヘ<4E>いったみたいだぞ,<@Dad>I saw Kirara come by a while ago.<4C>It looks like she went to go look for you at the beach.
 0x68026,おちついて パパ<4E>そんなにあわてたら<4C><&NAME>も<4E>ふあんに なるでしょ,<@Mom>Calm down Beisuke.<4C>You're making <&NAME> nervous.
 0x68028,<&NAME>が ぶじで<4E>ほんとうに よかったわ,"I'm really glad you're safe, <&NAME>."
-0x6802a,おかえリ・・・<4C>そ それは？<4E>そのメダルは どうしたんだ!？<4C>とうとう おまえも<4E>ロボトルの こころに めざめたか!<4C>そうだ これをやろう<4E>メダロット・スタートセットだ!,"<@Dad>Welcome back.... Hm?<4C>W-Where did you get that Medal?<4C>I see! So you've finally decided to become a Medafighter!<4C>In that case, you should have this... <49>It's a Medabot Starter Set!"
-0x6802c,はじめは パパが くみたててやろう<4C>Zボタンをおして<4E>ケイタイウィンドウをひらいてごらん<4C>メダロットの いろいろな<4E>じょうほうを みることが できるぞ<4C>1たいだと くみかえができないから<4E>おもしろさが わからないだろう<4C>おこづかいを やるから<4E>これでパーツを かってきなさい<4C>パパから 5000円を もらった,"<@Dad>Here, I'll show you how you put it together...<4C>Press <f02>B<f00> to open your <f02>Info Pad<f00> menu<4C>You can find lots of useful information on your Medabot there.<4C>Hmmm... But since you only have one set right now, you won't know how much fun it is to swap in different parts!<4C>Here, I'll give you some extra allowance. <49>Use this to buy some extra parts for your new Medabot!<4C><@None>Got ¥5000 from dad."
+0x6802a,おかえリ・・・<4C>そ それは？<4E>そのメダルは どうしたんだ!？<4C>とうとう おまえも<4E>ロボトルの こころに めざめたか!<4C>そうだ これをやろう<4E>メダロット・スタートセットだ!,"<@Dad>Welcome back.... Hm?<4C>W-Where did you get that Medal?<4C>I see! So you've finally decided to get into robattling!<4C>In that case, you should have this... <49>It's a Medabot Starter Set!"
+0x6802c,はじめは パパが くみたててやろう<4C>Zボタンをおして<4E>ケイタイウィンドウをひらいてごらん<4C>メダロットの いろいろな<4E>じょうほうを みることが できるぞ<4C>1たいだと くみかえができないから<4E>おもしろさが わからないだろう<4C>おこづかいを やるから<4E>これでパーツを かってきなさい<4C>パパから 5000円を もらった,"<@Dad>Here, I'll show you how you put it together...<4C>Press <f02>B<f00> to open your <f02>Phone<f00> menu<4C>You can find lots of useful information on your Medabot there.<4C>Hmmm... But since you only have one set right now, you won't know how much fun it is to swap in different parts!<4C>Here, I'll give you some extra allowance. <49>Use this to buy some extra parts for your new Medabot!<4C><@None>Got ¥5000 from dad."
 0x6802e,メダロットは じぶんで かんがえて<4E>こうげきする あいてをえらぶぞ<4C>メダロッターは どのパーツをつかうか<4E>きめてやるだけで いいぞ<4C>しかし! だれを ねらうとかは<4E>そのメダルの せいかくや<4C>どんなパーツを つけているかで<4E>おおきく かわるぞ<4C>いろんな くみあわせで さいきょうの<4E>メダロッターを めざすんだ!,"<@Dad>Medabots will think for themselves and choose which opponent to attack.<4C>The Medafighter only needs to tell them which parts to use.<4C>However!<49>Keep in mind that their choices depend a lot on the Medal's personality and which parts they have equipped.<4C>Try out lots of combinations, and strive to become the ultimate Medafighter!"
 0x68030,=0x6802e,=0x6802e
 0x68032,ワン! ワン!,<@Bonaparte>Woof! Woof!
@@ -54,7 +54,7 @@ Pointer[#version],Original,Translated
 0x68068,だから はいってくんなよ,<@Yanma>I just said don't come in here!
 0x6806a,デテイケ<4E>ポンコツ デテイケ,"GET OUT<4C>YOU PIECE OF TRASH, GET OUT"
 0x6806c,「せいこう」が たかければ<4E>こうげきが あたリやすいんだ,"The higher the <f02>Success<f00> rating is on a part, the better the chance for the attack to hit its target."
-0x6806e,せいかくの「ぼうぎょ」が たかいと<4E>あいての じゃくてんを ねらうんだ,"If your Medal's <f02>Defense <f00>stat is high, it'll aim for enemy weak spots more often."
+0x6806e,せいかくの「ぼうぎょ」が たかいと<4E>あいての じゃくてんを ねらうんだ,"If your Medal has a <f02>Defense <f00>personality, it'll aim for enemy weak spots more often."
 0x68070,メダロットが<4E>かいだんを のぼっていったよ,I saw a Medabot climbing the stairs.
 0x68072,メダルを なくしちゃった・・・<4E>メダロットが うごかないよー,I lost my Medal...<49>Now my Medabot won't move...
 0x68074,パーツは コンビニで うってるよ,They sell parts at the convenience store.
@@ -86,9 +86,9 @@ Pointer[#version],Original,Translated
 0x680a8,とうとう かんせいしたぞ<4C>これで あくのメダロットから<4E>こどもたちを まもれる!!,"<@Science>It's finally done! With this, we can protect the children from the evil Medabots!!"
 0x680aa,あのね じつはね ・・・<4C>このメダル なにもかいてないの<4C>ヘんなメダルでしょ？,By the way... this Medal doesn't have a symbol on it.<4C>Don't you find that strange?
 0x680ac,=0x680aa,=0x680aa
-0x680ae,メダロットって ロボトルで<4E>きずついても すぐに なおるけど<4C>あなたたちは そうはいかないんだから<4E>あんまリ あぶないことしちゃ だめよ,"<@Nurse>Medabots can quickly repair themselves after a robattle, but it won't be so easy if one of you children gets hurt.<4C><@NurseSad>Be sure to stay safe, alright?"
+0x680ae,メダロットって ロボトルで<4E>きずついても すぐに なおるけど<4C>あなたたちは そうはいかないんだから<4E>あんまリ あぶないことしちゃ だめよ,"<@Nurse>Medabots can quickly repair themselves after a robattle, but you children can't do the same.<4C><@NurseSad>So be sure to stay safe, alright?"
 0x680b0,わたしも メダロットもってるのよ<4E>だってあれ かわいいんだもの♥<4C>わたしのは かいふくタイプなのよ<4E>いつか おあいて してくれる？,"<@Nurse>You may not have guessed it, but even I have a Medabot of my own.<4C>She's a real cutie! ♥<4C>My Medabot is a type that specializes in repairs.<49>Perhaps I'll bring her in sometime?"
-0x680b2,あら <&NAME>くん<4E>こんにちは<4C>ほんたいかいヘの しゅつじょう<4E>おめでとう<4C>そうそう<4E>あなたの クラスの せんせいに<4C>きみと ユウキくんに とっくん<4E>してくれって たのまれてるの,"<@Nurse>Oh, <&NAME>! Hello.<4C>Congratulations on winning the tournament.<4C>Your teacher would like to do some special training with you and Yuuki."
+0x680b2,あら <&NAME>くん<4E>こんにちは<4C>ほんたいかいヘの しゅつじょう<4E>おめでとう<4C>そうそう<4E>あなたの クラスの せんせいに<4C>きみと ユウキくんに とっくん<4E>してくれって たのまれてるの,"<@Nurse>Oh, <&NAME>! Hello.<4C>Congratulations on winning the tournament.<4C>Your teacher asked me to do some special training with you and Yuuki."
 0x680b4,さんこうになるか わからないけど<4E>おやくに たてたら うれしいわ<4C>それじゃあ<4E>こころの じゅんびは いい？<*4>,"<@Nurse>I'm not sure if I'll be of any help but I'd be glad to.<4C>So, are you ready?<*4>"
 0x680b6,こんなので よかったら<4E>わたしのメダルを かしてあげるわ<4C>でも ムチャだけは しちゃだめよ,"<@Nurse>If you like, I could lend you my Medal.<4C><@NurseSad>But don't do anything reckless with it!"
 0x680b8,きゃくぶパーツ「ネツコ」を<4E>もってたら かしてくれないかしら<*4>,<@Nurse>Do you have the leg part <f02>Roots<f00>? I would like to borrow it.<*4>
@@ -134,11 +134,11 @@ Pointer[#version],Original,Translated
 0x68108,=0x68106,=0x68106
 0x6810a,なかなか やるじゃない<4E>すこしだけ みなおしちゃったな<4C>じんじゃで こうしきの<4E>トーナメントが ひらかれるんだけど<4C><&NAME>も<4E>さんかするんでしょ？,"<@Kirara>Impressive, you're better than I thought.<4C>There's a local tournament being held at the Shrine.<4C><@Kirara>Do you plan on participating, <&NAME>?"
 0x6810c,こんかいの きみのかつやくは<4E>しんぶんで よませてもらったよ<4C>ロボロボだんも ぼくがいったときに<4E>あらわれなくて せいかいだったね<4C>もし ぼくが あいてをしたら<4E>にげかえることも できなかったさ,"<@Yuuki>You were mentioned in the newspaper.<4C>The Rubberobo Gang was right to stay in hiding while I was in town. <4C>If they had tried to fight me, they wouldn't have stood a chance."
-0x6810e,<&NAME>ちゃん おげんき？<4C>わたくしも おげんきよ,"<@Paddy>How are you feeling, <&NAME>? I'm feeling great!"
+0x6810e,<&NAME>ちゃん おげんき？<4C>わたくしも おげんきよ,"<@Paddy>How are you feeling, <&NAME>? I feel great!"
 0x68110,しんぶんに のったからって<4E>ちょうしに のってんじゃないよ,<@IsekiSad>Don't act all high and mighty just because you're in the newspaper.
 0x68112,・・・ふん<4C>ちょうないたいかいでは<4E>ボコボコにしてやる,<@Kubota>...Hmph. <4C>I'll beat you to a pulp in the local tournament.
-0x68114,オレだって ロボロボだんの<4E>ひとリや ふたリ<4C>でも 3にんは かんべんしてくれよな,"<@Yanma>I can take one or two Rubberobo members, but...<4C><@YanmaSad>Three was too much..."
-0x68116,みんな げんきかっ!？<4C>せんせいは げんきだぞっ!!,<@Gym>Is everyone happy!? I'm happy!!
+0x68114,オレだって ロボロボだんの<4E>ひとリや ふたリ<4C>でも 3にんは かんべんしてくれよな,"<@Yanma>I can take one or two Rubberobo members, but...<4C><@YanmaSad>Three is asking too much..."
+0x68116,みんな げんきかっ!？<4C>せんせいは げんきだぞっ!!,<@Gym>Is everyone feeling good!? I feel great!!
 0x68118,やばんな メダロットたちだ<4C>みたまえ ぼくのメダロットを!,<@Yuuki>This is terrible. Look at the Medabots!<4C>Look at MY Medabot!
 0x6811a,きひんあふれる フォルムが<4E>・・・の きどうリょくは・・・<4C>と いうわけだよ どうだい<4E>なっとくしたかい？,<@YuukiSad>Its elegant form...<49>And its mobility is...<4C>...blah blah blah...<4C>Do you get it now?
 0x6811c,あらっ きょうは とうこうび<4E>じゃないのかしら？,<@Paddy>Huh? Isn't today a school day?
@@ -161,7 +161,7 @@ Pointer[#version],Original,Translated
 0x6813e,せんせいなら きょうしつに いるわよ<4C>リかのせんせいなら リかしつ<4C>おんがくのせんせいなら<4E>おんがくしつね,"If you're looking for the teachers, they're probably in their classrooms.<4C>The science teacher is usually in the chemistry lab, and the music teacher is in the music room."
 0x68140,こうちょうせんせいって<4E>こわいかお してるよね,The principal looks scary...
 0x68142,=0x68140,=0x68140
-0x68144,こうちょうせんせいも<4E>メダルもってるんだ<4C>まえに ポケットに いれるところ<4E>みちゃったんだ,Guess what? The principal has a Medal too.<4C>I spotted him taking it out of his pocket earlier.
+0x68144,こうちょうせんせいも<4E>メダルもってるんだ<4C>まえに ポケットに いれるところ<4E>みちゃったんだ,Guess what? The principal has a Medal too.<4C>I spotted him putting it one in his pocket earlier.
 0x68146,メダロットで そらがとべたら いいな,It would be cool if you could hitch a ride with a flying Medabot...
 0x68148,ドクショノ アキハ マダ・・・？,Are you not bored of reading yet...?
 0x6814a,ドクショハ イイネ,Reading is great.
@@ -206,7 +206,7 @@ Pointer[#version],Original,Translated
 0x68198,ゴゴゴゴゴゴッ,*rumble* *rumble* *rumble*
 0x6819a,アウッ アウッ!!,Awoo Awooo!!
 0x6819c,ぼうず きょうは ヒヨコ<4E>100円に まけといてやるぞ<4C>いつも 100円だって？<4E>こまかいことは きにすんな,"<@Chickseller>Hey, boy. I'm selling baby chicks for ¥100 today.<4C>What? <49>It was always ¥100?<4C>Ah, don't sweat the small stuff."
-0x6819e,ロボトルの うでまえは あがったか？<4C>いろんなパーツが ムチャクチャ<4E>やすいぜ かっていけよ,"<@Chickseller>Have your robattle skills improved?<4C>I've got a bunch of parts on discount, so come on and buy them!"
+0x6819e,ロボトルの うでまえは あがったか？<4C>いろんなパーツが ムチャクチャ<4E>やすいぜ かっていけよ,"<@Chickseller>Have your robattle skills improved?<4C>I've got a bunch of parts on sale, so come on and buy them!"
 0x681a0,ざいこが あまっちまってよ<4C>なあ かってくれよ<4E>500円で いいからよ<4C>どうしようかな・・・<4C>ようし かうか!<4E>かうんだな!,"<@Chickseller>I'm overstocked so feel free to buy from me.<4C>¥500, how 'bout it?<4C><@HikaruSad>What should I do...?<4C><@Hikaru>All right! I'll buy it!"
 0x681a2,オレも ロボトルやリてーなーロボッ,"<@Grunt>I want to robattle tooo, robo!"
 0x681a4,おい メダロットは<4E>もってきたロボか？<*4>,"<@Grunt>Hey, do you have a Medabot, robo? <*4>"
@@ -323,7 +323,7 @@ Pointer[#version],Original,Translated
 0x68282,なんだと!,What?!
 0x68284,ピッ ピー・・・<4C>メダロットの はんのうが ない<4C>ザーーーーーーー,"<@Static>...*beep* *beep*...<4C><@HikaruSad>It's no use, the Medabot isn't responding.<4C><@Static>Kshhhhh!"
 0x68286,こんなところに いたのか<4E>どうしたんだ？<4C>あっ パパ<4C>これは ひどいな<4E>よし パパに まかせなさい<4C>メダロットが かいふくした!,"<@Dad>Oh you were here? What happened?<4C><@Hikaru>Ah, Dad!<4C><@DadSad>I see, this looks pretty bad...<4C><@Dad>It's no problem though, let me handle it.<4C>There, I fixed your Medabot!"
-0x68288,ほら なおったぞ<4C>そろそろ よびのティンペットが<4E>ほしいころじゃないか？<4C>ここまでロボトルが じょうたつした<4E>ごほうびに これをあげよう,"<@Dad>It's fixed.<4C>You wanted a Tinpet, right?<4C>Here's a prize for all your efforts."
+0x68288,ほら なおったぞ<4C>そろそろ よびのティンペットが<4E>ほしいころじゃないか？<4C>ここまでロボトルが じょうたつした<4E>ごほうびに これをあげよう,"<@Dad>It's fixed.<4C>You want a spare Tinpet too, right?<4C>Here's a prize for all your efforts."
 0x6828a,あリがとう パパ<4C>きを つけて かえるんだぞ,"<@Hikaru>Thanks, Dad.<4C><@Dad>Be careful going back home."
 0x6828c,ふむ ワシと しょうぶするカー？,"<@Suzume>Hm, wanna battle me? Caw caw!"
 0x6828e,たかいところは にがてカー<4C>おまえのメダロットも<4E>みちづれに してやるカー,<@Suzume>Afraid of heights? Caw caw!<4C>I'm sure your Medabot is too! Caw caw!
@@ -368,7 +368,7 @@ Pointer[#version],Original,Translated
 0x682dc,はいっ いくであリますっ!<4C>いくわよっ!,"<@Minori>Yes, here I come, sir!<4C>Here I come!"
 0x682de,じゃあね あとは まかせたわ<4E><&NAME>くん♥<4C>キララ!<4C>ひとちがいよ<4C>わたしは キララっていう<4E>「かわいい」おんなのこ じゃないわ<4C>みんなにも とっくにバレてるって<4E>それに あのときケイタイが・・<4C>あー もうっ!<4C>せっかく わたしが<4E><&NAME>を ひとリにして<4C>ラスボスと いっきうちさせて<4E>あげようとしてるのに<4C>なんで いちいち よびとめるのっ!？<4C>ごっ ごめん・・・<4C>はやく いきなさいよっ!!<4C>はっ はいっ!,"<@Beauty>I'll leave the rest to you, <&NAME>♥<4C><@Hikaru>Kirara!<4C><@Beauty>You've got the wrong person. I'm not this ""cute"" Kirara girl.<4C><@Hikaru>I know who you are, I saw your phone.<4C><@Beauty>...Ah.<4C><@None>...<4C><@BeautySad>I did you a favor and cleared the way for you to face the final boss, why do you keep stopping me over every little thing!?<4C><@HikaruSad>S-sorry...<4C><@BeautySad>Just go already!!<4C><@HikaruSad>Y-yes, ma'am..."
 0x682e0,はいっ♥<4E>ごくろうさまっ♥,Good job♥
-0x682e2,とうとう ここまで きたな<4C>いずれは たおさねばならんと<4E>おもっていたが<4C>とうとう そのときが きたのだな<4C>うちゅうじんを でっちあげてまで<4E>すすめた そうだいな けいかくも<4C>きさまの おかげで<4E>なにもかも だいなしだ!<4C>いまさら ないても ゆるさんぞ!<4E>ロボトルかいしだぁっ!!,"<@Taiyo>So you finally arrived.<4C>I knew that one day I would have to defeat you.<4C>And that day has finally arrived.<4C><@TaiyoSad>Thanks to you thwarting my ""Alien Hoax"" plan, my ultimate plan is ruined!<4C>I'll never forgive you. Robattle!!"
+0x682e2,とうとう ここまで きたな<4C>いずれは たおさねばならんと<4E>おもっていたが<4C>とうとう そのときが きたのだな<4C>うちゅうじんを でっちあげてまで<4E>すすめた そうだいな けいかくも<4C>きさまの おかげで<4E>なにもかも だいなしだ!<4C>いまさら ないても ゆるさんぞ!<4E>ロボトルかいしだぁっ!!,"<@Taiyo>So you finally arrived.<4C>I knew that one day I would have to defeat you.<4C>And that day has finally arrived.<4C><@TaiyoSad>Thanks to you thwarting my ""Alien Hoax"" plan, my ultimate plan is ruined!<4C>I won't let this stand. Robattle me!!"
 0x682e4,せかいは わたしのものだぁ!!,<@Taiyo>The world is mine!!
 0x682e6,なんということだ このわたしが<4E>2かいも まけるとは!!<4C>ぬぉーーーっ!!,<@TaiyoSad>What is this?! Me? Defeated? For the second time?!<4C>Uuoooh!!
 0x682e8,な なんだ この ゆれは？<4C>まさか! そんなばかな!？<4C>あれは まだ<4E>かんせいしていないはずだっ!!,<@Taiyo>What is this quake?<4C>No! Impossible! It shouldn't be complete yet!!
@@ -383,12 +383,12 @@ Pointer[#version],Original,Translated
 0x682fa,ほんとうに いたんだ<4E>うちゅうじんが!<4C>うるさい だまって あるけっ!,<@TaiyoSad>There really are aliens!<4C><@Officer>Be quiet and walk!
 0x682fc,カラスは キラキラ ひかるものが<4E>すきなのさ<4C>すのなかに いろんなものを<4E>ためこんでいるんだ,Crows like shiny things.<4C>They have a bunch of stuff stockpiled in their nests.
 0x682fe,おやまには のらメダロットが<4E>いっぱいいるのよ,There are a lot of stray Medabots living on the mountain.
-0x68300,おにいちゃん あリがとう,"Thanks, Big Bro."
+0x68300,おにいちゃん あリがとう,"Thanks, mister."
 0x68302,メダルをとリかえしてくれて<4E>あリがとう,Thank you for getting my Medal back for me.
 0x68304,なあ ぼうず<4E>ロ ロボトルしようぜ・・・<4C>ウォ ゥゥゥ ゥアォーン,"Hey boy, let's robattle...<4C>A-Awoooooo!"
 0x68306,こんなすがたじゃ<4E>じょうたつできないぜ,I can't do anything when I look like this.
 0x68308,このメガネをかけろって？<4C>んっ メダルをみても<4E>なんともないぜっ!？<4C>これで おもいっきリ<4E>メダロットで あそべるぜ!<4C>さっそく ロボトルかいしだぜ!!,"<@Hikaru>Put on these glasses.<4C><@None>Wow, I couldn't even see my Medals without these!<4C>Now I can definitely play with my Medabots!<4C>Let's robattle!"
-0x6830a,やっと まともなにんげんに<4E>もどれたぜ<4C>ん？<4E>なんかヘんなこと いったか？,<@Hikaru>So you finally became a decent human being again?<4C>Hm? Did I say something wrong?
+0x6830a,やっと まともなにんげんに<4E>もどれたぜ<4C>ん？<4E>なんかヘんなこと いったか？,<@Hikaru>Looks like you finally became a normal human being again.<4C>Hm? Did I say something wrong?
 0x6830c,おれに まけてるようじゃ<4E>まだまだだぜ<4C>つよくなって でなおしてきな だぜ,It looks like I lost. I still have a long way to go.<4C>But I will have my rematch once I get stronger!
 0x6830e,しごとのあとの 1ぱいは うまいっ!,Nothing like a cold one after work!
 0x68310,さけのさかなが ほしいのう・・・,I want some fish to go with my sake...
@@ -497,7 +497,7 @@ Pointer[#version],Original,Translated
 0x683dc,つよくなってきたみたいね<4E>そろそろ やまのほうヘいってみたら？,<@Kirara>You seem to have to gotten a little stronger. <49>How about you try heading over to the mountains?
 0x683de,トーナメントに でますか？<*4>,Enter the tournament?<*4>
 0x683e0,これでおわったと おもったら<4E>おおまちがいでチュ,"<@Inago>If you thought it was over, then you are sadly mistaken."
-0x683e2,Zボタンをおすと<4E>ウインドウが ひらくんだ<4C>ケイタイは<4E>メダロットの じょうほう<4C>アイテムは<4E>もっている アイテムが みれる<4C>セーブは これまでの<4E>ゲームないようを きろくできるぞ,"Press B to open the menu.<4C>The Info Pad has information on your Medabot, and the Item menu lets you check what items you're carrying.<4C>Choose ""Save"" when you want to record your progress in the game so far."
+0x683e2,Zボタンをおすと<4E>ウインドウが ひらくんだ<4C>ケイタイは<4E>メダロットの じょうほう<4C>アイテムは<4E>もっている アイテムが みれる<4C>セーブは これまでの<4E>ゲームないようを きろくできるぞ,"Press B to open the menu.<4C>The Phone menu has information on your Medabot, and the Item menu lets you check what items you have.<4C>Choose ""Save"" when you want to record your progress in the game so far."
 0x683e4,「うつ」や「ねらいうち」のパーツは<4C>「なぐる」や「がむしゃら」に<4E>くらべて あたリにくいけど<4C>こうげきするときに<4E>あいてを きめることが できるから<4C>リーダーだけ をねらって<4E>いっきに たおすこともできるんだ,"<f02>Shoot <f00>and <f02>Snipe <f00>parts are a bit less accurate than <f02>Strike<f00> and <f02>Berserk <f00>parts, but they let you see which Medabot it'll target before you select them.<4C>If you can land all of your attacks on the opponent's leader, you can put a quick end to the battle."
 0x683e6,きみのメダルは レベルいくつ？<4E>ぼくのメダルは レベル3さ<4C>もっともっと ロボトルして<4E>レベルをあげなきゃ,What level is your Medal?<49>Mine is level 3!<4C>I need to let it robattle more so it can level up!
 0x683e8,きみはメダロット 1たいしか<4E>もっていないのか<4C>さいこうで 9たいまで<4E>もてるって うわさだよ,So you only have 1 Medabot?<4C>They say you can keep as many as 9.
